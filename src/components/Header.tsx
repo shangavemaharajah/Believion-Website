@@ -1,36 +1,72 @@
 import { Button } from "@/components/ui/button"
-import { Menu, Globe, Phone } from "lucide-react"
+import { Menu, Phone, X } from "lucide-react"
+import { fadeInDown } from "@/components/ui/motion"
+import { useState } from "react"
 
 const Header = () => {
+  const [isMenuOpen, setIsMenuOpen] = useState(false)
+
   return (
-    <header className="fixed top-0 w-full bg-background/95 backdrop-blur-sm border-b border-border z-50">
+    <header className={`fixed top-0 w-full bg-background/95 backdrop-blur-sm border-b border-border z-50 ${fadeInDown}`}>
       <div className="container mx-auto px-4 py-4">
         <div className="flex items-center justify-between">
-          <div className="flex items-center space-x-2">
-            <Globe className="h-8 w-8 text-navy" />
-            <span className="text-xl font-bold text-navy">Believion</span>
+          <div className="flex items-center space-x-2 hover-scale">
+            <img src="src/assets/a01da78b-e2a6-4368-8a64-bfa852bbf915.jpg" alt="Believion Logo" className="h-12 w-12 md:h-16 md:w-16" />
+            <span className="text-lg md:text-xl font-bold text-blue-600">Believion</span>
           </div>
           
-          <nav className="hidden md:flex items-center space-x-8">
-            <a href="#services" className="text-foreground hover:text-navy transition-colors">Services</a>
-            <a href="#countries" className="text-foreground hover:text-navy transition-colors">Countries</a>
-            <a href="#about" className="text-foreground hover:text-navy transition-colors">About</a>
-            <a href="#contact" className="text-foreground hover:text-navy transition-colors">Contact</a>
+          <nav className="hidden md:flex items-center space-x-6 lg:space-x-8">
+            <a href="/services" className="text-gray-800 hover:text-blue-600 transition-colors hover-scale text-sm md:text-base">Services</a>
+            <a href="/countries" className="text-gray-800 hover:text-blue-600 transition-colors hover-scale text-sm md:text-base">Countries</a>
+            <a href="/about" className="text-gray-800 hover:text-blue-600 transition-colors hover-scale text-sm md:text-base">About</a>
+            <a href="/contact" className="text-gray-800 hover:text-blue-600 transition-colors hover-scale text-sm md:text-base">Contact</a>
           </nav>
           
-          <div className="flex items-center space-x-4">
-             <div className="hidden md:flex items-center space-x-2 text-sm text-muted-foreground">
-               <Phone className="h-4 w-4" />
-               <span>+94 76 273 0770</span>
+          <div className="flex items-center space-x-2 md:space-x-4">
+             <div className="hidden md:flex items-center space-x-2 text-sm text-gray-600 hover-scale">
+               <Phone className="h-4 w-4 text-blue-600" />
+               <span className="text-gray-800 text-sm md:text-base">+94 76 273 0770</span>
              </div>
-            <Button variant="professional" size="sm">
+            <Button variant="professional" size="sm" className="hidden md:block hover-scale text-sm">
               Free Consultation
             </Button>
-            <Button variant="ghost" size="icon" className="md:hidden">
-              <Menu className="h-5 w-5" />
+            <Button
+              variant="ghost"
+              size="icon"
+              className="md:hidden hover-scale"
+              onClick={() => setIsMenuOpen(!isMenuOpen)}
+            >
+              {isMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
             </Button>
           </div>
         </div>
+        
+        {/* Mobile Menu */}
+        {isMenuOpen && (
+          <div className="md:hidden mt-4 pb-4 border-t border-border pt-4">
+            <div className="flex flex-col space-y-4">
+              <a href="/services" className="text-gray-800 hover:text-blue-600 transition-colors hover-scale py-2 text-base">
+                Services
+              </a>
+              <a href="/countries" className="text-gray-800 hover:text-blue-600 transition-colors hover-scale py-2 text-base">
+                Countries
+              </a>
+              <a href="/about" className="text-gray-800 hover:text-blue-600 transition-colors hover-scale py-2 text-base">
+                About
+              </a>
+              <a href="/contact" className="text-gray-800 hover:text-blue-600 transition-colors hover-scale py-2 text-base">
+                Contact
+              </a>
+              <div className="flex items-center space-x-2 pt-2">
+                <Phone className="h-4 w-4 text-blue-600" />
+                <span className="text-gray-800">+94 76 273 0770</span>
+              </div>
+              <Button variant="professional" size="sm" className="w-full hover-scale">
+                Free Consultation
+              </Button>
+            </div>
+          </div>
+        )}
       </div>
     </header>
   )

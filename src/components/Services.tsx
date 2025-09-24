@@ -1,5 +1,7 @@
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+import { CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+import { GlareCard } from "@/components/ui/glare-card"
 import { FileText, Users, CheckCircle, Headphones, BookOpen, Plane } from "lucide-react"
+import { fadeInUp } from "@/components/ui/motion"
 
 const services = [
   {
@@ -42,41 +44,43 @@ const services = [
 
 const Services = () => {
   return (
-    <section id="services" className="py-20 bg-gradient-subtle">
+    <section id="services" className="py-16 md:py-20 bg-gradient-subtle">
       <div className="container mx-auto px-4">
-        <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-5xl font-bold text-navy mb-4">
+        <div className={`text-center mb-12 md:mb-16 ${fadeInUp}`}>
+          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-blue-600 mb-4">
             Our Comprehensive Services
           </h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
+          <p className="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto">
             End-to-end support for your European study visa journey
           </p>
         </div>
         
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 animate-stagger">
           {services.map((service, index) => (
-            <Card key={index} className="group hover:shadow-card transition-all duration-300 hover:-translate-y-1 border hover:border-accent/20">
-              <CardHeader className="text-center">
-                <div className="mx-auto mb-4 p-3 bg-gradient-accent rounded-full w-fit group-hover:scale-110 transition-transform">
-                  <service.icon className="h-6 w-6 text-white" />
+            <GlareCard key={index} className="group">
+              <div className="h-full flex flex-col">
+                <div className="p-4 md:p-6 flex-grow">
+                  <div className="text-center">
+                    <div className="mx-auto mb-4 p-3 bg-gradient-to-r from-cyan-500 to-teal-400 rounded-full w-fit group-hover:scale-110 transition-transform hover-scale">
+                      <service.icon className="h-5 w-5 md:h-6 md:w-6 text-white" />
+                    </div>
+                    <h3 className="text-lg md:text-xl font-bold text-blue-600 mb-2">{service.title}</h3>
+                    <p className="text-gray-600 mb-4 text-sm md:text-base">
+                      {service.description}
+                    </p>
+                  </div>
+                   
+                  <ul className="space-y-2">
+                    {service.features.map((feature, idx) => (
+                      <li key={idx} className="flex items-center space-x-2">
+                        <CheckCircle className="h-4 w-4 text-cyan-400 flex-shrink-0" />
+                        <span className="text-sm text-gray-800">{feature}</span>
+                      </li>
+                    ))}
+                  </ul>
                 </div>
-                <CardTitle className="text-xl text-navy mb-2">{service.title}</CardTitle>
-                <CardDescription className="text-muted-foreground">
-                  {service.description}
-                </CardDescription>
-              </CardHeader>
-              
-              <CardContent>
-                <ul className="space-y-2">
-                  {service.features.map((feature, idx) => (
-                    <li key={idx} className="flex items-center space-x-2">
-                      <CheckCircle className="h-4 w-4 text-accent flex-shrink-0" />
-                      <span className="text-sm text-foreground">{feature}</span>
-                    </li>
-                  ))}
-                </ul>
-              </CardContent>
-            </Card>
+              </div>
+            </GlareCard>
           ))}
         </div>
       </div>
