@@ -4,6 +4,7 @@ import { Badge } from "@/components/ui/badge"
 import { Card, CardContent, CardHeader, CardFooter } from "@/components/ui/card"
 import { Clock, GraduationCap, MapPin, ChevronDown, ChevronUp, Star, Users, Award, Sparkles, Zap, Heart } from "lucide-react"
 import { motion } from "framer-motion"
+import { useNavigate } from "react-router-dom"
 
 // Import your flag images
 import GermanyFlag from "@/assets/germany.png"
@@ -36,8 +37,8 @@ const countries = [
       "Health insurance",
     ],
     features: ["No Tuition Fees", "High Employment", "EU Residence"],
-    gradient: "from-blue-500 to-cyan-500",
-    glowColor: "blue",
+    gradient: "from-gray-200 to-gray-200",
+    glowColor: "gray",
   },
   {
     id: 2,
@@ -63,8 +64,8 @@ const countries = [
       "TB test (if applicable)",
     ],
     features: ["Top Rankings", "Flexible Entry", "Global Recognition"],
-    gradient: "from-purple-500 to-pink-500",
-    glowColor: "purple",
+    gradient: "from-gray-200 to-gray-200",
+    glowColor: "gray",
   },
   {
     id: 3,
@@ -90,8 +91,8 @@ const countries = [
       "French/English proficiency",
     ],
     features: ["Low Cost", "Cultural Hub", "EU Access"],
-    gradient: "from-green-500 to-teal-500",
-    glowColor: "green",
+    gradient: "from-gray-200 to-gray-200",
+    glowColor: "gray",
   },
   {
     id: 4,
@@ -117,8 +118,8 @@ const countries = [
       "Health insurance",
     ],
     features: ["Budget Friendly", "EU Degree", "Safe Environment"],
-    gradient: "from-orange-500 to-red-500",
-    glowColor: "orange",
+    gradient: "from-gray-200 to-gray-200",
+    glowColor: "gray",
   },
 ]
 
@@ -126,6 +127,7 @@ const CountryCard = ({ country, index }) => {
   const [isExpanded, setIsExpanded] = useState(false)
   const [isHovered, setIsHovered] = useState(false)
   const [isLiked, setIsLiked] = useState(false)
+  const navigate = useNavigate()
 
   const getPopularityColor = (popularity) => {
     switch (popularity) {
@@ -179,21 +181,11 @@ const CountryCard = ({ country, index }) => {
 
   const likeVariants = {
     initial: { scale: 1 },
-    liked: { scale: [1, 1.3, 1], color: "#ec4899" }
+    liked: { scale: [1, 1.3, 1], color: "#3b82f6" }
   }
 
   return (
-    <motion.div
-      variants={cardVariants}
-      initial="hidden"
-      animate="visible"
-      whileHover="hover"
-      whileTap="tap"
-      onHoverStart={() => setIsHovered(true)}
-      onHoverEnd={() => setIsHovered(false)}
-      className="h-full"
-    >
-      <Card className={`h-full border-0 shadow-2xl bg-gradient-to-br from-white to-gray-50/50 backdrop-blur-sm
+    <Card className={`h-full border-0 shadow-2xl bg-gradient-to-br from-white to-gray-50/50 backdrop-blur-sm
         transition-all duration-500 ${getGlowEffect(country.glowColor)}
         hover:shadow-2xl relative overflow-hidden group`}>
         
@@ -222,7 +214,7 @@ const CountryCard = ({ country, index }) => {
             className="p-2 rounded-full bg-white/80 backdrop-blur-sm shadow-lg"
           >
             <Heart
-              className={`h-4 w-4 md:h-5 md:w-5 ${isLiked ? 'fill-pink-500 text-pink-500' : 'text-gray-400'}`}
+              className={`h-4 w-4 md:h-5 md:w-5 ${isLiked ? 'fill-blue-500 text-blue-500' : 'text-gray-400'}`}
             />
           </motion.button>
         </motion.div>
@@ -261,9 +253,7 @@ const CountryCard = ({ country, index }) => {
               whileHover={{ scale: 1.05 }}
               className="mt-2 sm:mt-0"
             >
-              <Badge className={`${getPopularityColor(country.popularity)} shadow-lg text-xs`}>
-                {country.popularity}
-              </Badge>
+              
             </motion.div>
           </motion.div>
 
@@ -306,7 +296,7 @@ const CountryCard = ({ country, index }) => {
               >
                 <Badge
                   variant="outline"
-                  className={`bg-gradient-to-r ${country.gradient} text-white border-0 shadow-lg
+                  className={`bg-gradient-to-r ${country.gradient} text-black border-0 shadow-lg
                     hover:shadow-xl transition-shadow duration-300 text-xs`}
                 >
                   {feature}
@@ -324,11 +314,11 @@ const CountryCard = ({ country, index }) => {
               className="flex items-center space-x-2 text-sm"
               whileHover={{ x: 5 }}
             >
-              <GraduationCap className="h-4 w-4 text-blue-500" />
+              <GraduationCap className="h-4 w-4 text-black" />
               <span className="font-medium text-sm md:text-base">{country.universities}</span>
             </motion.div>
             <motion.div
-              className={`bg-gradient-to-r ${country.gradient} rounded-lg p-3 text-white shadow-lg
+              className={`bg-gradient-to-r ${country.gradient} rounded-lg p-3 text-black shadow-lg
                 hover:shadow-xl transition-shadow duration-300`}
               whileHover={{ scale: 1.02 }}
             >
@@ -388,7 +378,7 @@ const CountryCard = ({ country, index }) => {
                     animate={{ x: 0, opacity: isExpanded ? 1 : 0 }}
                     transition={{ delay: 0.2 + idx * 0.05 }}
                   >
-                    <Zap className="h-3 w-3 text-blue-500 mr-2 mt-0.5" />
+                    <Zap className="h-3 w-3 text-black mr-2 mt-0.5" />
                     {req}
                   </motion.li>
                 ))}
@@ -403,7 +393,7 @@ const CountryCard = ({ country, index }) => {
               variant="ghost"
               size="sm"
               onClick={() => setIsExpanded(!isExpanded)}
-              className={`w-full bg-gradient-to-r ${country.gradient} text-white shadow-lg
+              className={`w-full bg-gradient-to-r ${country.gradient} text-black shadow-lg
                 hover:shadow-xl transition-all duration-300 text-sm`}
             >
               {isExpanded ? (
@@ -418,30 +408,15 @@ const CountryCard = ({ country, index }) => {
             </Button>
           </motion.div>
 
-          <motion.div
-            whileHover={{ scale: 1.05 }}
-            whileTap={{ scale: 0.95 }}
-          >
-            <Button className="w-full bg-gray-900 text-white shadow-lg hover:shadow-xl
-              hover:bg-black transition-all duration-300 group text-sm">
-              <MapPin className="h-4 w-4 mr-2 group-hover:scale-110 transition-transform" />
-              Explore {country.name} Opportunities
-              <motion.span
-                animate={{ x: [0, 5, 0] }}
-                transition={{ duration: 1.5, repeat: Infinity }}
-                className="ml-1"
-              >
-                →
-              </motion.span>
-            </Button>
-          </motion.div>
+          
         </CardFooter>
       </Card>
-    </motion.div>
   )
 }
 
 const CountryServices = () => {
+  const navigate = useNavigate()
+  
   const containerVariants = {
     hidden: { opacity: 0 },
     visible: {
@@ -518,13 +493,10 @@ const CountryServices = () => {
             whileTap={{ scale: 0.95 }}
           >
             <Button
-              size="lg"
-              className="bg-gradient-to-r from-purple-600 to-pink-600 text-white shadow-2xl
-                hover:shadow-3xl transition-all duration-300 px-6 md:px-8 py-3 text-base md:text-lg"
+              onClick={() => navigate('/country')}
+              className="bg-gradient-to-r from-blue-600 to-cyan-600 text-white px-8 py-3 text-lg font-semibold shadow-lg hover:shadow-xl transition-all duration-300"
             >
-              <Sparkles className="h-4 w-4 md:h-5 md:w-5 mr-2" />
-              Compare All Countries
-              <Zap className="h-4 w-4 md:h-5 md:w-5 ml-2" />
+              Explore Countries
             </Button>
           </motion.div>
         </motion.div>

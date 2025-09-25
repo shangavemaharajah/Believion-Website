@@ -50,7 +50,7 @@ const Footer = () => {
             <ul className="space-y-3">
                <li className="flex items-center space-x-2 hover-scale">
                  <Phone className="h-4 w-4 text-cyan-400" />
-                 <span className="text-gray-300 text-sm">+94 76 273 0770</span>
+                 <span className="text-gray-300 text-sm">+94 74 080 4612</span>
                </li>
               <li className="flex items-center space-x-2 hover-scale">
                 <Mail className="h-4 w-4 text-cyan-400" />
