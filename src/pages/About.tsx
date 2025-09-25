@@ -2,16 +2,21 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Card, CardContent } from "@/components/ui/card";
 import { useEffect } from "react";
-import {
-  fadeInUp,
-  fadeInLeft,
-  fadeInRight,
-} from "@/components/ui/motion";
+import { fadeInUp, fadeInLeft, fadeInRight } from "@/components/ui/motion";
+import { motion } from "framer-motion";
 import { GradientCard } from "@/components/ui/Gradient";
 import UserGroupSolidRounded from "@/components/icons copy/Team/UserGroupSolidRounded";
 import GlobeSolidRounded from "@/components/icons copy/Team/GlobeSolidRounded";
 import AiWebBrowsingSolidRounded from "@/components/icons copy/Home/AiWebBrowsingSolidRounded";
 import FavouriteSolidRounded from "@/components/icons copy/About/FavouriteSolidRounded";
+import { Facebook, Linkedin } from "lucide-react";
+import {
+  ComposableMap,
+  Geographies,
+  Geography,
+  Marker,
+  Line,
+} from "react-simple-maps";
 
 const About = () => {
   useEffect(() => {
@@ -91,6 +96,15 @@ const About = () => {
     },
   ];
 
+  // Coordinates for countries (longitude, latitude)
+const locations = [
+  { name: "Germany", coordinates: [10.4515, 51.1657] },
+  { name: "UK", coordinates: [-3.4360, 55.3781] },
+  { name: "France", coordinates: [2.2137, 46.6034] },
+  { name: "Latvia", coordinates: [24.6032, 56.8796] }, // Updated
+];
+
+
   return (
     <div className="min-h-screen">
       <Header />
@@ -105,11 +119,19 @@ const About = () => {
                 Believion
               </span>
             </h1>
-            <p className="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto mb-6">
               Your trusted partner in realizing European education dreams. We
               specialize in visa consultation and application support for
               students aspiring to study in Germany, UK, and France.
             </p>
+            <div className="flex justify-center space-x-4">
+              <a href="https://www.facebook.com/Believionlk?mibextid=ZbWKwL" target="_blank" rel="noopener noreferrer" className="w-10 h-10 md:w-12 md:h-12 bg-cyan-400/20 rounded-full flex items-center justify-center hover:bg-cyan-400/30 transition-colors hover-scale">
+                <Facebook className="h-5 w-5 md:h-6 md:w-6 text-cyan-400" />
+              </a>
+              <a href="https://www.linkedin.com/company/believion/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 md:w-12 md:h-12 bg-cyan-400/20 rounded-full flex items-center justify-center hover:bg-cyan-400/30 transition-colors hover-scale">
+                <Linkedin className="h-5 w-5 md:h-6 md:w-6 text-cyan-400" />
+              </a>
+            </div>
           </div>
 
           {/* Achievements */}
@@ -162,7 +184,11 @@ const About = () => {
               </p>
               <p>
                 Our journey began when our founders, themselves international
-                students, experienced firsthand the difficulties of understanding visa requirements, selecting the right universities, and preparing comprehensive applications. They realized there was a need for a consultancy that could provide genuine, personalized guidance to students.
+                students, experienced firsthand the difficulties of
+                understanding visa requirements, selecting the right
+                universities, and preparing comprehensive applications. They
+                realized there was a need for a consultancy that could provide
+                genuine, personalized guidance to students.
               </p>
               <p>
                 Today, Believion stands as a beacon of trust and excellence in
@@ -173,23 +199,91 @@ const About = () => {
               </p>
             </div>
 
-            {/* Map */}
-            <div className={`relative ${fadeInRight}`}>
-              <div className="relative mx-auto max-w-md">
-                <div className="absolute inset-0 bg-gradient-to-r from-cyan-400 to-teal-400 rounded-lg filter blur-3xl opacity-20 animate-pulse"></div>
-                <div className="relative bg-gradient-to-br from-blue-50 to-cyan-50 rounded-lg p-2 shadow-elegant overflow-hidden">
-                  <div className="transform scale-125 origin-center">
-                    {/* Placeholder for map component */}
-                    <div className="flex items-center justify-center h-64 bg-gradient-to-br from-blue-100 to-cyan-100 rounded-lg">
-                      <div className="text-center">
-                        <GlobeSolidRounded className="h-16 w-16 mx-auto text-cyan-500 mb-4" />
-                        <p className="text-lg font-medium text-cyan-700">European Network</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
+            {/* Zoomed World Map */}
+            {/* Zoomed World Map with Bigger Frame */}
+<div className={`relative ${fadeInRight}`}>
+  <div className="relative mx-auto max-w-4xl">
+    <div className="absolute inset-0 bg-gradient-to-r from-cyan-400 to-teal-400 rounded-lg filter blur-3xl opacity-20 animate-pulse"></div>
+    <div className="relative bg-gradient-to-br from-blue-50 to-cyan-50 rounded-lg p-4 shadow-elegant overflow-hidden">
+      <div className="h-96 md:h-[500px]">
+        <ComposableMap
+          projectionConfig={{ scale: 1500, center: [10, 52] }}
+          className="w-full h-full"
+        >
+          <Geographies geography="https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json">
+            {({ geographies }) =>
+              geographies.map((geo) => (
+                <Geography
+                  key={geo.rsmKey}
+                  geography={geo}
+                  style={{
+                    default: { fill: "#e0f2fe", outline: "none" },
+                    hover: { fill: "#bae6fd", outline: "none" },
+                    pressed: { fill: "#7dd3fc", outline: "none" },
+                  }}
+                />
+              ))
+            }
+          </Geographies>
+
+          {/* Animated Markers */}
+          {locations.map(({ name, coordinates }, index) => (
+            <Marker key={name} coordinates={coordinates}>
+              <motion.circle
+                r={6}
+                fill="red"
+                stroke="#fff"
+                strokeWidth={2}
+                animate={{ scale: [1, 1.5, 1] }}
+                transition={{
+                  repeat: Infinity,
+                  duration: 2,
+                  delay: index * 0.3,
+                }}
+              />
+              <text
+                textAnchor="middle"
+                y={-12}
+                style={{
+                  fontSize: "12px",
+                  fill: "#333",
+                  fontWeight: "bold",
+                }}
+              >
+                {name}
+              </text>
+            </Marker>
+          ))}
+
+          {/* Animated Connections */}
+          {[
+            [locations[0].coordinates, locations[1].coordinates],
+            [locations[0].coordinates, locations[2].coordinates],
+            [locations[0].coordinates, locations[3].coordinates],
+          ].map(([from, to], i) => (
+            <motion.line
+              key={i}
+              x1={from[0]}
+              y1={from[1]}
+              x2={to[0]}
+              y2={to[1]}
+              stroke="red"
+              strokeWidth={2}
+              strokeDasharray="4,4"
+              animate={{ strokeDashoffset: [0, 8] }}
+              transition={{
+                repeat: Infinity,
+                duration: 1.5,
+                delay: i * 0.3,
+              }}
+            />
+          ))}
+        </ComposableMap>
+      </div>
+    </div>
+  </div>
+</div>
+
           </div>
         </div>
       </section>
@@ -270,7 +364,6 @@ const About = () => {
           </div>
         </div>
       </section>
-
       <Footer />
     </div>
   );

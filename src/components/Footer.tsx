@@ -1,4 +1,5 @@
 import { Globe, Mail, Phone, MapPin } from "lucide-react"
+import { Facebook, Linkedin } from "lucide-react"
 import { fadeInUp } from "@/components/ui/motion"
 
 const Footer = () => {
@@ -15,15 +16,12 @@ const Footer = () => {
                Your trusted partner for European student visa consultation with 5 years of experience and 100% scholarship opportunities.
              </p>
             <div className="flex space-x-3 md:space-x-4">
-              <div className="w-8 h-8 md:w-10 md:h-10 bg-cyan-400/20 rounded-full flex items-center justify-center hover:bg-cyan-400/30 transition-colors cursor-pointer hover-scale">
-                <span className="text-cyan-400 font-bold text-sm md:text-base">f</span>
-              </div>
-              <div className="w-8 h-8 md:w-10 md:h-10 bg-cyan-400/20 rounded-full flex items-center justify-center hover:bg-cyan-400/30 transition-colors cursor-pointer hover-scale">
-                <span className="text-cyan-400 font-bold text-sm md:text-base">in</span>
-              </div>
-              <div className="w-8 h-8 md:w-10 md:h-10 bg-cyan-400/20 rounded-full flex items-center justify-center hover:bg-cyan-400/30 transition-colors cursor-pointer hover-scale">
-                <span className="text-cyan-400 font-bold text-sm md:text-base">@</span>
-              </div>
+              <a href="https://www.facebook.com/Believionlk?mibextid=ZbWKwL" target="_blank" rel="noopener noreferrer" className="w-8 h-8 md:w-10 md:h-10 bg-cyan-400/20 rounded-full flex items-center justify-center hover:bg-cyan-400/30 transition-colors hover-scale">
+                <Facebook className="h-4 w-4 md:h-5 md:w-5 text-cyan-400" />
+              </a>
+              <a href="https://www.linkedin.com/company/believion/" target="_blank" rel="noopener noreferrer" className="w-8 h-8 md:w-10 md:h-10 bg-cyan-400/20 rounded-full flex items-center justify-center hover:bg-cyan-400/30 transition-colors hover-scale">
+                <Linkedin className="h-4 w-4 md:h-5 md:w-5 text-cyan-400" />
+              </a>
             </div>
           </div>
           

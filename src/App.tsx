@@ -8,6 +8,8 @@ import About from "./pages/About";
 import Services from "./pages/Services";
 import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
+import ITServices from "./pages/IT";
+import ImmigrationServices from "./pages/ImmigrationServices";
 
 const queryClient = new QueryClient();
 
@@ -23,6 +25,8 @@ const App = () => (
           <Route path="/services" element={<Services />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="*" element={<NotFound />} />
+          <Route path="/it-services" element={<ITServices />} />
+          <Route path="immigration-services" element={<ImmigrationServices />} />
         </Routes>
       </BrowserRouter>
     </TooltipProvider>
