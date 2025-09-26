@@ -24,7 +24,7 @@ features: ["Eligibility assessment", "Document preparation", "Application suppor
 },
 {
 icon: Shield,
-title: "Work Visa & Permits",
+title: "job seeking Visa & Permit",
 description: "Guidance for employment-based immigration to Europe",
 features: ["Work permit applications", "EU Blue Card processing", "Job search assistance", "Contract review"]
 },
