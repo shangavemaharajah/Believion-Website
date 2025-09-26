@@ -29,7 +29,7 @@ const Hero = () => {
                 Education
               </h1>
               <p className="text-lg md:text-xl text-gray-600 leading-relaxed">
-                Expert visa consultation for studying in Germany, UK, and
+                Expert visa consultation for studying in Germany, UK, Latvia and
                 France. We've helped over 1,000 students achieve their European
                 education dreams.
               </p>
