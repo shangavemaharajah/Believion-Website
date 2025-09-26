@@ -48,7 +48,7 @@ const Contact = () => {
                     </div>
                     <div>
                       <div className="font-semibold text-blue-600">Email</div>
-                      <div className="text-gray-600">info@believion.com</div>
+                      <div className="text-gray-600">info@believion.lk</div>
                     </div>
                   </div>
                   
@@ -58,7 +58,7 @@ const Contact = () => {
                     </div>
                      <div>
                        <div className="font-semibold text-blue-600">Address</div>
-                       <div className="text-gray-600">Main Street, Kalmunai - 02</div>
+                       <div className="text-gray-600">No 10/30/1/1, Pamankada Lane, Wellawatta, Colombo 06, Sri Lanka</div>
                      </div>
                   </div>
                   
@@ -133,6 +133,7 @@ const Contact = () => {
                     <option>Germany</option>
                     <option>United Kingdom</option>
                     <option>France</option>
+                    <option>Latvia</option>
                     <option>Other/Multiple</option>
                   </select>
                 </div>

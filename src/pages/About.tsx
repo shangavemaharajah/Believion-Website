@@ -1,10 +1,9 @@
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
 import { Card, CardContent } from "@/components/ui/card";
 import { useEffect } from "react";
 import { fadeInUp, fadeInLeft, fadeInRight } from "@/components/ui/motion";
 import { motion } from "framer-motion";
 import { GradientCard } from "@/components/ui/Gradient";
+import partnershipImage from "../assets/logo.png";
 import UserGroupSolidRounded from "@/components/icons copy/Team/UserGroupSolidRounded";
 import GlobeSolidRounded from "@/components/icons copy/Team/GlobeSolidRounded";
 import AiWebBrowsingSolidRounded from "@/components/icons copy/Home/AiWebBrowsingSolidRounded";
@@ -20,35 +19,8 @@ import {
 
 const About = () => {
   useEffect(() => {
-    document.title = "About Us - Believion Euro Visa Pathfinder";
+    document.title = "About Us - Believion";
   }, []);
-
-  const teamMembers = [
-    {
-      name: "Dr. Sarah Johnson",
-      role: "Lead Visa Consultant",
-      experience: "12+ years",
-      expertise: "German & UK Education Systems",
-    },
-    {
-      name: "Michael Chen",
-      role: "Senior Education Advisor",
-      experience: "10+ years",
-      expertise: "French University Admissions",
-    },
-    {
-      name: "Emma Rodriguez",
-      role: "Application Specialist",
-      experience: "8+ years",
-      expertise: "Document Preparation & Review",
-    },
-    {
-      name: "David Kim",
-      role: "Student Success Manager",
-      experience: "7+ years",
-      expertise: "Pre-departure Support",
-    },
-  ];
 
   const achievements = [
     {
@@ -58,7 +30,7 @@ const About = () => {
     },
     {
       icon: GlobeSolidRounded,
-      value: "3",
+      value: "4",
       label: "European Countries Covered",
     },
     {
@@ -97,18 +69,15 @@ const About = () => {
   ];
 
   // Coordinates for countries (longitude, latitude)
-const locations = [
-  { name: "Germany", coordinates: [10.4515, 51.1657] },
-  { name: "UK", coordinates: [-3.4360, 55.3781] },
-  { name: "France", coordinates: [2.2137, 46.6034] },
-  { name: "Latvia", coordinates: [24.6032, 56.8796] }, // Updated
-];
-
+  const locations = [
+    { name: "Germany", coordinates: [10.4515, 51.1657] },
+    { name: "UK", coordinates: [-3.436, 55.3781] },
+    { name: "France", coordinates: [2.2137, 46.6034] },
+    { name: "Latvia", coordinates: [24.6032, 56.8796] }, // Updated
+  ];
 
   return (
-    <div className="min-h-screen">
-      <Header />
-
+    <div>
       {/* Hero Section */}
       <section className="pt-24 md:pt-32 pb-16 md:pb-20 bg-gradient-subtle">
         <div className="container mx-auto px-4">
@@ -122,16 +91,8 @@ const locations = [
             <p className="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto mb-6">
               Your trusted partner in realizing European education dreams. We
               specialize in visa consultation and application support for
-              students aspiring to study in Germany, UK, and France.
+              students aspiring to study in Germany, UK, France, and Latvia.
             </p>
-            <div className="flex justify-center space-x-4">
-              <a href="https://www.facebook.com/Believionlk?mibextid=ZbWKwL" target="_blank" rel="noopener noreferrer" className="w-10 h-10 md:w-12 md:h-12 bg-cyan-400/20 rounded-full flex items-center justify-center hover:bg-cyan-400/30 transition-colors hover-scale">
-                <Facebook className="h-5 w-5 md:h-6 md:w-6 text-cyan-400" />
-              </a>
-              <a href="https://www.linkedin.com/company/believion/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 md:w-12 md:h-12 bg-cyan-400/20 rounded-full flex items-center justify-center hover:bg-cyan-400/30 transition-colors hover-scale">
-                <Linkedin className="h-5 w-5 md:h-6 md:w-6 text-cyan-400" />
-              </a>
-            </div>
           </div>
 
           {/* Achievements */}
@@ -194,96 +155,93 @@ const locations = [
                 Today, Believion stands as a beacon of trust and excellence in
                 the education consultancy sector. We've helped over 1000
                 students achieve their dreams of studying in Europe, maintaining
-                a remarkable 99% visa success rate across Germany, UK, and
-                France.
+                a remarkable 99% visa success rate across Germany, UK, France,
+                and Latvia.
               </p>
             </div>
 
-            {/* Zoomed World Map */}
-            {/* Zoomed World Map with Bigger Frame */}
-<div className={`relative ${fadeInRight}`}>
-  <div className="relative mx-auto max-w-4xl">
-    <div className="absolute inset-0 bg-gradient-to-r from-cyan-400 to-teal-400 rounded-lg filter blur-3xl opacity-20 animate-pulse"></div>
-    <div className="relative bg-gradient-to-br from-blue-50 to-cyan-50 rounded-lg p-4 shadow-elegant overflow-hidden">
-      <div className="h-96 md:h-[500px]">
-        <ComposableMap
-          projectionConfig={{ scale: 1500, center: [10, 52] }}
-          className="w-full h-full"
-        >
-          <Geographies geography="https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json">
-            {({ geographies }) =>
-              geographies.map((geo) => (
-                <Geography
-                  key={geo.rsmKey}
-                  geography={geo}
-                  style={{
-                    default: { fill: "#e0f2fe", outline: "none" },
-                    hover: { fill: "#bae6fd", outline: "none" },
-                    pressed: { fill: "#7dd3fc", outline: "none" },
-                  }}
-                />
-              ))
-            }
-          </Geographies>
+            <div className={`relative ${fadeInRight}`}>
+              <div className="relative mx-auto max-w-4xl">
+                <div className="absolute inset-0 bg-gradient-to-r from-cyan-400 to-teal-400 rounded-lg filter blur-3xl opacity-20 animate-pulse"></div>
+                <div className="relative bg-gradient-to-br from-blue-50 to-cyan-50 rounded-lg p-4 shadow-elegant overflow-hidden">
+                  <div className="h-96 md:h-[500px]">
+                    <ComposableMap
+                      projectionConfig={{ scale: 1500, center: [10, 52] }}
+                      className="w-full h-full"
+                    >
+                      <Geographies geography="https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json">
+                        {({ geographies }) =>
+                          geographies.map((geo) => (
+                            <Geography
+                              key={geo.rsmKey}
+                              geography={geo}
+                              style={{
+                                default: { fill: "#e0f2fe", outline: "none" },
+                                hover: { fill: "#bae6fd", outline: "none" },
+                                pressed: { fill: "#7dd3fc", outline: "none" },
+                              }}
+                            />
+                          ))
+                        }
+                      </Geographies>
 
-          {/* Animated Markers */}
-          {locations.map(({ name, coordinates }, index) => (
-            <Marker key={name} coordinates={coordinates}>
-              <motion.circle
-                r={6}
-                fill="red"
-                stroke="#fff"
-                strokeWidth={2}
-                animate={{ scale: [1, 1.5, 1] }}
-                transition={{
-                  repeat: Infinity,
-                  duration: 2,
-                  delay: index * 0.3,
-                }}
-              />
-              <text
-                textAnchor="middle"
-                y={-12}
-                style={{
-                  fontSize: "12px",
-                  fill: "#333",
-                  fontWeight: "bold",
-                }}
-              >
-                {name}
-              </text>
-            </Marker>
-          ))}
+                      {/* Animated Markers */}
+                      {locations.map(({ name, coordinates }, index) => (
+                        <Marker key={name} coordinates={coordinates}>
+                          <motion.circle
+                            r={6}
+                            fill="red"
+                            stroke="#fff"
+                            strokeWidth={2}
+                            animate={{ scale: [1, 1.5, 1] }}
+                            transition={{
+                              repeat: Infinity,
+                              duration: 2,
+                              delay: index * 0.3,
+                            }}
+                          />
+                          <text
+                            textAnchor="middle"
+                            y={-12}
+                            style={{
+                              fontSize: "12px",
+                              fill: "#333",
+                              fontWeight: "bold",
+                            }}
+                          >
+                            {name}
+                          </text>
+                        </Marker>
+                      ))}
 
-          {/* Animated Connections */}
-          {[
-            [locations[0].coordinates, locations[1].coordinates],
-            [locations[0].coordinates, locations[2].coordinates],
-            [locations[0].coordinates, locations[3].coordinates],
-          ].map(([from, to], i) => (
-            <motion.line
-              key={i}
-              x1={from[0]}
-              y1={from[1]}
-              x2={to[0]}
-              y2={to[1]}
-              stroke="red"
-              strokeWidth={2}
-              strokeDasharray="4,4"
-              animate={{ strokeDashoffset: [0, 8] }}
-              transition={{
-                repeat: Infinity,
-                duration: 1.5,
-                delay: i * 0.3,
-              }}
-            />
-          ))}
-        </ComposableMap>
-      </div>
-    </div>
-  </div>
-</div>
-
+                      {/* Animated Connections */}
+                      {[
+                        [locations[0].coordinates, locations[1].coordinates],
+                        [locations[0].coordinates, locations[2].coordinates],
+                        [locations[0].coordinates, locations[3].coordinates],
+                      ].map(([from, to], i) => (
+                        <motion.line
+                          key={i}
+                          x1={from[0]}
+                          y1={from[1]}
+                          x2={to[0]}
+                          y2={to[1]}
+                          stroke="red"
+                          strokeWidth={2}
+                          strokeDasharray="4,4"
+                          animate={{ strokeDashoffset: [0, 8] }}
+                          transition={{
+                            repeat: Infinity,
+                            duration: 1.5,
+                            delay: i * 0.3,
+                          }}
+                        />
+                      ))}
+                    </ComposableMap>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -320,51 +278,87 @@ const locations = [
         </div>
       </section>
 
-      {/* Team Section */}
+      {/* Partnership Section */}
       <section className="py-16 md:py-20 bg-white">
         <div className="container mx-auto px-4">
           <div className={`text-center mb-12 md:mb-16 ${fadeInUp}`}>
             <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-blue-600 mb-4">
-              Meet Our Expert Team
+              Partnership With Ravana Migration
             </h2>
             <p className="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto">
-              Experienced professionals dedicated to your success
+              Believion's collaboration with Ravana Migration
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8 animate-stagger">
-            {teamMembers.map((member, index) => (
-              <Card
-                key={index}
-                className="text-center group hover:shadow-card transition-all duration-300 hover:-translate-y-1 border hover:border-accent/20 hover-lift"
-              >
-                <CardContent className="pt-6 md:pt-8">
-                  <div className="mx-auto mb-6 p-1 bg-gradient-to-r from-cyan-400 to-teal-400 rounded-full w-20 h-20 md:w-24 md:h-24 hover-scale">
-                    <div className="bg-white rounded-full w-full h-full flex items-center justify-center">
-                      <div className="text-xl md:text-2xl font-bold text-cyan-400">
-                        {member.name.charAt(0)}
-                      </div>
-                    </div>
-                  </div>
-                  <h3 className="text-lg md:text-xl font-bold text-blue-600 mb-1">
-                    {member.name}
+          <div className="grid md:grid-cols-2 gap-8 lg:gap-12 items-center">
+            <div
+              className={`space-y-6 text-base md:text-lg text-gray-800 ${fadeInLeft}`}
+            >
+              <p>
+                We are proud to announce our strategic partnership with Ravana
+                Migration, a leading name in the immigration and education
+                consultancy industry. This collaboration brings together two
+                powerhouse organizations with a shared vision of making
+                international education accessible to students worldwide.
+              </p>
+              <p>
+                Through this partnership, Believion and Ravana Migration combine
+                their expertise, resources, and networks to provide students
+                with unparalleled support throughout their journey to studying
+                in Europe. Our joint efforts ensure that students receive
+                comprehensive guidance from application to arrival.
+              </p>
+              <p>
+                Together, we offer expanded services, including specialized visa
+                processing, university placement assistance, pre-departure
+                orientation, and post-arrival support. Our partnership
+                represents a commitment to excellence and student success in the
+                global education landscape.
+              </p>
+            </div>
+
+            <div className={`relative ${fadeInRight}`}>
+              <div className="bg-gradient-to-br from-blue-50 to-cyan-50 rounded-xl p-8 shadow-elegant">
+                <div className="text-center mb-6">
+                  <img
+                    src={partnershipImage}
+                    alt="Believion and Ravana Migration Partnership"
+                    className="mx-auto mb-6 rounded-lg shadow-md w-64 max-w-md hover-scale"
+                  />
+
+                  <h3 className="text-xl font-bold text-blue-600 mb-2">
+                    Partnership Benefits
                   </h3>
-                  <p className="text-cyan-400 font-medium mb-2 text-sm md:text-base">
-                    {member.role}
-                  </p>
-                  <p className="text-xs md:text-sm text-gray-600 mb-2">
-                    {member.experience} experience
-                  </p>
-                  <p className="text-xs md:text-sm text-gray-800">
-                    {member.expertise}
-                  </p>
-                </CardContent>
-              </Card>
-            ))}
+                </div>
+                <ul className="space-y-3">
+                  <li className="flex items-start space-x-3">
+                    <div className="w-2 h-2 bg-cyan-400 rounded-full mt-2"></div>
+                    <span>
+                      Combined expertise in European education systems
+                    </span>
+                  </li>
+                  <li className="flex items-start space-x-3">
+                    <div className="w-2 h-2 bg-cyan-400 rounded-full mt-2"></div>
+                    <span>Expanded network of partner universities</span>
+                  </li>
+                  <li className="flex items-start space-x-3">
+                    <div className="w-2 h-2 bg-cyan-400 rounded-full mt-2"></div>
+                    <span>Enhanced visa processing success rates</span>
+                  </li>
+                  <li className="flex items-start space-x-3">
+                    <div className="w-2 h-2 bg-cyan-400 rounded-full mt-2"></div>
+                    <span>Comprehensive pre and post-arrival support</span>
+                  </li>
+                  <li className="flex items-start space-x-3">
+                    <div className="w-2 h-2 bg-cyan-400 rounded-full mt-2"></div>
+                    <span>Access to exclusive scholarship opportunities</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
           </div>
         </div>
       </section>
-      <Footer />
     </div>
   );
 };

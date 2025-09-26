@@ -3,6 +3,7 @@ import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Layout from "./components/Layout";
 import Index from "./pages/Index";
 import About from "./pages/About";
 import Services from "./pages/Services";
@@ -22,14 +23,14 @@ const App = () => (
       <Sonner />
       <BrowserRouter>
         <Routes>
-          <Route path="/" element={<Index />} />
-          <Route path="/about" element={<About />} />
-          <Route path="/services" element={<Services />} />
-          <Route path="/contact" element={<Contact />} />
-          <Route path="/country" element={<Country />} />
-          <Route path="*" element={<NotFound />} />
-          <Route path="/it-services" element={<ITServices />} />
-          <Route path="immigration-services" element={<ImmigrationServices />} />
+          <Route path="/" element={<Layout><Index /></Layout>} />
+          <Route path="/about" element={<Layout><About /></Layout>} />
+          <Route path="/services" element={<Layout><Services /></Layout>} />
+          <Route path="/contact" element={<Layout><Contact /></Layout>} />
+          <Route path="/country" element={<Layout><Country /></Layout>} />
+          <Route path="*" element={<Layout><NotFound /></Layout>} />
+          <Route path="/it-services" element={<Layout><ITServices /></Layout>} />
+          <Route path="immigration-services" element={<Layout><ImmigrationServices /></Layout>} />
         </Routes>
       </BrowserRouter>
     </TooltipProvider>

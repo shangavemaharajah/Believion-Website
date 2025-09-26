@@ -1,5 +1,3 @@
-import Header from "@/components/Header"
-import Footer from "@/components/Footer"
 import { useEffect } from "react"
 import { fadeInUp } from "@/components/ui/motion"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
@@ -8,7 +6,7 @@ import { FileText, Users, CheckCircle, Headphones, BookOpen, Plane, Shield, Glob
 
 const ImmigrationServices = () => {
 useEffect(() => {
-document.title = "Immigration Services - Believion Euro Visa Pathfinder"
+document.title = "Immigration Services - Believion"
 }, [])
 
 const services = [
@@ -60,8 +58,7 @@ const benefits = [
 ]
 
 return (
-<div className="min-h-screen">
-<Header />
+<div>
 
   <section className="pt-32 pb-20 bg-gradient-subtle">
     <div className="container mx-auto px-4">
@@ -153,7 +150,6 @@ return (
     </div>
   </section>
   
-  <Footer />
 </div>
 
 

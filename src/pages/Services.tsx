@@ -1,18 +1,14 @@
-import Header from "@/components/Header"
-import Footer from "@/components/Footer"
 import ServicesComponent from "@/components/Services"
 import { useEffect } from "react"
 import { fadeInUp } from "@/components/ui/motion"
 
 const ServicesPage = () => {
   useEffect(() => {
-    document.title = "Our Services - Believion Euro Visa Pathfinder"
+    document.title = "Our Services - Believion"
   }, [])
 
   return (
-    <div className="min-h-screen">
-      <Header />
-      
+    <div>
       <section className="pt-32 pb-20 bg-gradient-subtle">
         <div className="container mx-auto px-4">
           <div className={`text-center mb-16 ${fadeInUp}`}>
@@ -27,8 +23,6 @@ const ServicesPage = () => {
       </section>
 
       <ServicesComponent />
-      
-      <Footer />
     </div>
   );
 };

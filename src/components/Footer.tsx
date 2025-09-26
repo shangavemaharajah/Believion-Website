@@ -1,6 +1,7 @@
-import { Globe, Mail, Phone, MapPin } from "lucide-react"
+import { Mail, Phone, MapPin } from "lucide-react"
 import { Facebook, Linkedin } from "lucide-react"
 import { fadeInUp } from "@/components/ui/motion"
+import logo from "../assets/a01da78b-e2a6-4368-8a64-bfa852bbf915.jpg"
 
 const Footer = () => {
   return (
@@ -9,7 +10,7 @@ const Footer = () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 animate-stagger">
           <div className={`space-y-4 ${fadeInUp}`}>
             <div className="flex items-center space-x-2 hover-scale">
-              <Globe className="h-6 w-6 md:h-8 md:w-8 text-cyan-400" />
+              <img src={logo} alt="Believion Logo" className="h-8 w-8 md:h-10 md:w-10" />
               <span className="text-lg md:text-xl font-bold">Believion</span>
             </div>
              <p className="text-gray-300 text-sm md:text-base">
@@ -31,7 +32,7 @@ const Footer = () => {
               <li><a href="#" className="text-gray-300 hover:text-cyan-400 transition-colors hover-scale text-sm">Germany Visa</a></li>
               <li><a href="#" className="text-gray-300 hover:text-cyan-400 transition-colors hover-scale text-sm">UK Visa</a></li>
               <li><a href="#" className="text-gray-300 hover:text-cyan-400 transition-colors hover-scale text-sm">France Visa</a></li>
-              <li><a href="#" className="text-gray-300 hover:text-cyan-400 transition-colors hover-scale text-sm">Compare Options</a></li>
+              <li><a href="#" className="text-gray-300 hover:text-cyan-400 transition-colors hover-scale text-sm">Latvia Visa</a></li>
             </ul>
           </div>
           
@@ -54,11 +55,11 @@ const Footer = () => {
                </li>
               <li className="flex items-center space-x-2 hover-scale">
                 <Mail className="h-4 w-4 text-cyan-400" />
-                <span className="text-gray-300 text-sm">info@believion.com</span>
+                <span className="text-gray-300 text-sm">info@believion.lk</span>
               </li>
                <li className="flex items-center space-x-2 hover-scale">
                  <MapPin className="h-4 w-4 text-cyan-400" />
-                 <span className="text-gray-300 text-sm">Kalmunai - 02</span>
+                 <span className="text-gray-300 text-sm">No 10/30/1/1, Pamankada Lane, Wellawatta, Colombo 06, Sri Lanka</span>
                </li>
             </ul>
           </div>

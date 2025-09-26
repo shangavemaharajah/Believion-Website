@@ -9,6 +9,7 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
+import logo from "../assets/a01da78b-e2a6-4368-8a64-bfa852bbf915.jpg";
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -25,7 +26,7 @@ const Header = () => {
             onClick={() => navigate("/")}
           >
             <img
-              src="src/assets/a01da78b-e2a6-4368-8a64-bfa852bbf915.jpg"
+              src={logo}
               alt="Believion Logo"
               className="h-12 w-12 md:h-16 md:w-16"
             />
@@ -140,7 +141,7 @@ const Header = () => {
                 IT Services
               </a>
               <a
-                href="/countries"
+                href="/country"
                 className="text-gray-800 hover:text-blue-600 transition-colors hover-scale py-2 text-base"
               >
                 Countries
