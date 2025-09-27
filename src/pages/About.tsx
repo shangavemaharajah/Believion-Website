@@ -4,6 +4,7 @@ import { fadeInUp, fadeInLeft, fadeInRight } from "@/components/ui/motion";
 import { motion } from "framer-motion";
 import { GradientCard } from "@/components/ui/Gradient";
 import partnershipImage from "../assets/logo.png";
+import fintibaImage from "../assets/055403c60ea158da5965a78446cb63fa_fgraphic.jpg";
 import UserGroupSolidRounded from "@/components/icons copy/Team/UserGroupSolidRounded";
 import GlobeSolidRounded from "@/components/icons copy/Team/GlobeSolidRounded";
 import AiWebBrowsingSolidRounded from "@/components/icons copy/Home/AiWebBrowsingSolidRounded";
@@ -90,7 +91,7 @@ const About = () => {
             </h1>
             <p className="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto mb-6">
               Your trusted partner in realizing European education dreams. We
-              specialize in visa consultation and application support for
+              specialize in visa consultation, IT services and consultancy and application support for
               students aspiring to study in Germany, UK, France, and Latvia.
             </p>
           </div>
@@ -274,6 +275,76 @@ const About = () => {
                 </CardContent>
               </GradientCard>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Fintiba Partnership Section */}
+      <section className="py-16 md:py-20 bg-white">
+        <div className="container mx-auto px-4">
+          <div className={`text-center mb-12 md:mb-16 ${fadeInUp}`}>
+            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-blue-600 mb-4">
+              Financial Support Partner - Fintiba
+            </h2>
+            <p className="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto">
+              Believion's partnership with Fintiba
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-8 lg:gap-12 items-center">
+            <div
+              className={`space-y-6 text-base md:text-lg text-gray-800 ${fadeInLeft}`}
+            >
+              <p>
+                To further simplify your journey, Believion has partnered with Fintiba, a secure platform that specializes in blocked accounts—a requirement for many international student visas, particularly in Germany. This partnership ensures our students have a smooth and reliable way to handle their required financial verification.
+              </p>
+              <p>
+                Fintiba offers a streamlined process for creating and managing blocked accounts, which is a mandatory requirement for student visas to Germany. Their digital platform makes it easy for students to set up their accounts, transfer funds, and generate the necessary documentation for visa applications.
+              </p>
+              <p>
+                Through this partnership, Believion students receive priority support and guidance throughout the financial verification process. Fintiba's expertise in German financial regulations combined with Believion's educational consultancy creates a seamless experience for students pursuing their academic dreams in Germany.
+              </p>
+            </div>
+
+            <div className={`relative ${fadeInRight}`}>
+              <div className="bg-gradient-to-br from-blue-50 to-cyan-50 rounded-xl p-8 shadow-elegant">
+                <div className="text-center mb-6">
+                  <img
+                    src={fintibaImage}
+                    alt="Believion and Fintiba Partnership"
+                    className="mx-auto mb-6 rounded-lg shadow-md w-64 max-w-md hover-scale"
+                  />
+
+                  <h3 className="text-xl font-bold text-blue-600 mb-2">
+                    Partnership Benefits
+                  </h3>
+                </div>
+                <ul className="space-y-3">
+                  <li className="flex items-start space-x-3">
+                    <div className="w-2 h-2 bg-cyan-400 rounded-full mt-2"></div>
+                    <span>
+                      Simplified blocked account setup process
+                    </span>
+                  </li>
+                  <li className="flex items-start space-x-3">
+                    <div className="w-2 h-2 bg-cyan-400 rounded-full mt-2"></div>
+                    <span>Digital platform for easy account management</span>
+                  </li>
+                  <li className="flex items-start space-x-3">
+                    <div className="w-2 h-2 bg-cyan-400 rounded-full mt-2"></div>
+                    <span>Expert guidance on German financial requirements</span>
+                  </li>
+                  <li className="flex items-start space-x-3">
+                    <div className="w-2 h-2 bg-cyan-400 rounded-full mt-2"></div>
+                    <span>Priority support for Believion students</span>
+                  </li>
+                  <li className="flex items-start space-x-3">
+                    <div className="w-2 h-2 bg-cyan-400 rounded-full mt-2"></div>
+                    <span>Seamless integration with visa application process</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
           </div>
         </div>
       </section>
