@@ -38,7 +38,7 @@ const Hero = () => {
             <div className="space-y-3">
               {[
                 "99% visa success rate",
-                "Expert guidance for 3 top destinations",
+                "Expert guidance for 4 top destinations",
                 "End-to-end application support",
               ].map((benefit, index) => (
                 <div key={index} className="flex items-center space-x-3">
