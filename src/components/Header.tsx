@@ -55,12 +55,6 @@ const Header = () => {
               BPO Services
             </a>
             <a
-              href="/country"
-              className="text-gray-800 hover:text-blue-600 transition-colors hover-scale text-sm md:text-base"
-            >
-              Countries
-            </a>
-            <a
               href="/about"
               className="text-gray-800 hover:text-blue-600 transition-colors hover-scale text-sm md:text-base"
             >
@@ -125,12 +119,6 @@ const Header = () => {
                 className="text-gray-800 hover:text-blue-600 transition-colors hover-scale py-2 text-base"
               >
                 BPO Services
-              </a>
-              <a
-                href="/country"
-                className="text-gray-800 hover:text-blue-600 transition-colors hover-scale py-2 text-base"
-              >
-                Countries
               </a>
               <a
                 href="/about"

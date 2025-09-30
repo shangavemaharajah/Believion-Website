@@ -39,10 +39,9 @@ const Footer = () => {
           <div className={fadeInUp}>
             <h3 className="text-base md:text-lg font-semibold mb-3 md:mb-4 text-cyan-400">Services</h3>
             <ul className="space-y-2">
-              <li><a href="#" className="text-gray-300 hover:text-cyan-400 transition-colors hover-scale text-sm">Visa Consultation</a></li>
-              <li><a href="#" className="text-gray-300 hover:text-cyan-400 transition-colors hover-scale text-sm">Document Preparation</a></li>
-              <li><a href="#" className="text-gray-300 hover:text-cyan-400 transition-colors hover-scale text-sm">University Selection</a></li>
-              <li><a href="#" className="text-gray-300 hover:text-cyan-400 transition-colors hover-scale text-sm">Interview Prep</a></li>
+              <li><a href="/immigration-services" className="text-gray-300 hover:text-cyan-400 transition-colors hover-scale text-sm">Immigration Services</a></li>
+              <li><a href="/it-services" className="text-gray-300 hover:text-cyan-400 transition-colors hover-scale text-sm">IT Services</a></li>
+              <li><a href="/bpo-services" className="text-gray-300 hover:text-cyan-400 transition-colors hover-scale text-sm">BPO Services</a></li>
             </ul>
           </div>
           
@@ -59,7 +58,7 @@ const Footer = () => {
               </li>
                <li className="flex items-center space-x-2 hover-scale">
                  <MapPin className="h-4 w-4 text-cyan-400" />
-                 <span className="text-gray-300 text-sm">No 10/30/1/1, Pamankada Lane, Wellawatta, Colombo 06, Sri Lanka</span>
+                 <span className="text-gray-300 text-sm">Main Street Kalmunai -02</span>
                </li>
             </ul>
           </div>

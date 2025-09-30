@@ -1,44 +1,26 @@
 import { CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { GlareCard } from "@/components/ui/glare-card"
-import { FileText, Users, CheckCircle, Headphones, BookOpen, Plane } from "lucide-react"
+import { CheckCircle, Plane, Monitor } from "lucide-react"
 import { fadeInUp } from "@/components/ui/motion"
 
 const services = [
   {
-    icon: FileText,
-    title: "Document Preparation",
-    description: "Complete assistance with visa documentation, application forms, and supporting documents",
-    features: ["Document checklist", "Form filling assistance", "Document verification", "Translation services"]
+    icon: Plane,
+    title: "Immigration Services",
+    description: "Expert visa consultation and application support for your European education journey",
+    features: ["Visa application assistance", "Document preparation", "Interview preparation", "Pre-departure support"]
   },
   {
-    icon: Users,
-    title: "Personal Consultation", 
-    description: "One-on-one guidance from our visa experts throughout your application journey",
-    features: ["Initial assessment", "Strategy planning", "Regular check-ins", "Expert advice"]
-  },
-  {
-    icon: BookOpen,
-    title: "University Selection",
-    description: "Guidance on choosing the right university and program for your career goals",
-    features: ["University matching", "Program analysis", "Application support", "Scholarship guidance"]
+    icon: Monitor,
+    title: "IT Services",
+    description: "Comprehensive IT solutions for businesses and educational institutions",
+    features: ["Software development", "System integration", "IT consulting", "Technical support"]
   },
   {
     icon: CheckCircle,
-    title: "Application Review",
-    description: "Thorough review of your complete application before submission",
-    features: ["Quality assurance", "Error checking", "Optimization tips", "Submission guidance"]
-  },
-  {
-    icon: Headphones,
-    title: "Interview Preparation",
-    description: "Mock interviews and preparation for visa interviews and university admissions",
-    features: ["Mock sessions", "Question practice", "Confidence building", "Success strategies"]
-  },
-  {
-    icon: Plane,
-    title: "Pre-Departure Support",
-    description: "Complete support for your journey to Europe including accommodation and orientation",
-    features: ["Accommodation help", "Travel guidance", "Orientation sessions", "Local contacts"]
+    title: "BPO Services",
+    description: "Business Process Outsourcing solutions tailored to your needs",
+    features: ["Front Office BPO", "Back Office BPO", "Knowledge Process Outsourcing", "Customer support"]
   }
 ]
 
@@ -48,10 +30,10 @@ const Services = () => {
       <div className="container mx-auto px-4">
         <div className={`text-center mb-12 md:mb-16 ${fadeInUp}`}>
           <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-blue-600 mb-4">
-            Our Comprehensive Services
+            Our Services
           </h2>
           <p className="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto">
-            End-to-end support for your European study visa journey
+            Comprehensive solutions for your education, immigration, IT, and business needs
           </p>
         </div>
         

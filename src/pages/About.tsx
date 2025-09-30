@@ -117,6 +117,134 @@ const About = () => {
               </GradientCard>
             ))}
           </div>
+
+          {/* IT Services Statistics */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 mb-12 md:mb-16 animate-stagger">
+            <GradientCard
+              className="text-center border-0 shadow-elegant hover-lift"
+            >
+              <CardContent className="pt-6">
+                <div className="mx-auto mb-4 p-3 bg-gradient-to-r from-cyan-400 to-teal-400 rounded-full w-fit hover-scale">
+                  <UserGroupSolidRounded className="h-5 w-5 md:h-6 md:w-6 text-white" />
+                </div>
+                <div className="text-2xl md:text-3xl font-bold text-blue-600 mb-2">
+                  5+ Years
+                </div>
+                <div className="text-gray-600 text-sm md:text-base">
+                  IT Service Excellence
+                </div>
+              </CardContent>
+            </GradientCard>
+            <GradientCard
+              className="text-center border-0 shadow-elegant hover-lift"
+            >
+              <CardContent className="pt-6">
+                <div className="mx-auto mb-4 p-3 bg-gradient-to-r from-cyan-400 to-teal-400 rounded-full w-fit hover-scale">
+                  <AiWebBrowsingSolidRounded className="h-5 w-5 md:h-6 md:w-6 text-white" />
+                </div>
+                <div className="text-2xl md:text-3xl font-bold text-blue-600 mb-2">
+                  10+ Projects
+                </div>
+                <div className="text-gray-600 text-sm md:text-base">
+                  Delivered
+                </div>
+              </CardContent>
+            </GradientCard>
+            <GradientCard
+              className="text-center border-0 shadow-elegant hover-lift"
+            >
+              <CardContent className="pt-6">
+                <div className="mx-auto mb-4 p-3 bg-gradient-to-r from-cyan-400 to-teal-400 rounded-full w-fit hover-scale">
+                  <GlobeSolidRounded className="h-5 w-5 md:h-6 md:w-6 text-white" />
+                </div>
+                <div className="text-2xl md:text-3xl font-bold text-blue-600 mb-2">
+                  5+ Global
+                </div>
+                <div className="text-gray-600 text-sm md:text-base">
+                  Clients Served
+                </div>
+              </CardContent>
+            </GradientCard>
+            <GradientCard
+              className="text-center border-0 shadow-elegant hover-lift"
+            >
+              <CardContent className="pt-6">
+                <div className="mx-auto mb-4 p-3 bg-gradient-to-r from-cyan-400 to-teal-400 rounded-full w-fit hover-scale">
+                  <FavouriteSolidRounded className="h-5 w-5 md:h-6 md:w-6 text-white" />
+                </div>
+                <div className="text-2xl md:text-3xl font-bold text-blue-600 mb-2">
+                  24/7
+                </div>
+                <div className="text-gray-600 text-sm md:text-base">
+                  Technical Support
+                </div>
+              </CardContent>
+            </GradientCard>
+          </div>
+
+          {/* BPO Services Statistics */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 mb-12 md:mb-16 animate-stagger">
+            <GradientCard
+              className="text-center border-0 shadow-elegant hover-lift"
+            >
+              <CardContent className="pt-6">
+                <div className="mx-auto mb-4 p-3 bg-gradient-to-r from-cyan-400 to-teal-400 rounded-full w-fit hover-scale">
+                  <UserGroupSolidRounded className="h-5 w-5 md:h-6 md:w-6 text-white" />
+                </div>
+                <div className="text-2xl md:text-3xl font-bold text-blue-600 mb-2">
+                  5+ Years
+                </div>
+                <div className="text-gray-600 text-sm md:text-base">
+                  BPO Service Excellence
+                </div>
+              </CardContent>
+            </GradientCard>
+            <GradientCard
+              className="text-center border-0 shadow-elegant hover-lift"
+            >
+              <CardContent className="pt-6">
+                <div className="mx-auto mb-4 p-3 bg-gradient-to-r from-cyan-400 to-teal-400 rounded-full w-fit hover-scale">
+                  <AiWebBrowsingSolidRounded className="h-5 w-5 md:h-6 md:w-6 text-white" />
+                </div>
+                <div className="text-2xl md:text-3xl font-bold text-blue-600 mb-2">
+                  10+ Successful
+                </div>
+                <div className="text-gray-600 text-sm md:text-base">
+                  Projects
+                </div>
+              </CardContent>
+            </GradientCard>
+            <GradientCard
+              className="text-center border-0 shadow-elegant hover-lift"
+            >
+              <CardContent className="pt-6">
+                <div className="mx-auto mb-4 p-3 bg-gradient-to-r from-cyan-400 to-teal-400 rounded-full w-fit hover-scale">
+                  <GlobeSolidRounded className="h-5 w-5 md:h-6 md:w-6 text-white" />
+                </div>
+                <div className="text-2xl md:text-3xl font-bold text-blue-600 mb-2">
+                  15 Satisfied
+                </div>
+                <div className="text-gray-600 text-sm md:text-base">
+                  Global Clients
+                </div>
+              </CardContent>
+            </GradientCard>
+            <GradientCard
+              className="text-center border-0 shadow-elegant hover-lift"
+            >
+              <CardContent className="pt-6">
+                <div className="mx-auto mb-4 p-3 bg-gradient-to-r from-cyan-400 to-teal-400 rounded-full w-fit hover-scale">
+                  <FavouriteSolidRounded className="h-5 w-5 md:h-6 md:w-6 text-white" />
+                </div>
+                <div className="text-2xl md:text-3xl font-bold text-blue-600 mb-2">
+                  99%
+                </div>
+                <div className="text-gray-600 text-sm md:text-base">
+                  Customer Retention Rate
+                </div>
+              </CardContent>
+            </GradientCard>
+          </div>
         </div>
       </section>
 

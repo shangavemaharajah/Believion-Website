@@ -58,7 +58,7 @@ const Contact = () => {
                     </div>
                      <div>
                        <div className="font-semibold text-blue-600">Address</div>
-                       <div className="text-gray-600">No 10/30/1/1, Pamankada Lane, Wellawatta, Colombo 06, Sri Lanka</div>
+                       <div className="text-gray-600">Main Street Kalmunai -02</div>
                      </div>
                   </div>
                   
@@ -84,15 +84,11 @@ const Contact = () => {
                  </li>
                  <li className="flex items-center space-x-3 hover-scale">
                    <div className="w-2 h-2 bg-teal-400 rounded-full"></div>
-                   <span>1000+ successful visa applications</span>
+                   <span>Over 1000 Successful Student & Immigration Services</span>
                  </li>
                 <li className="flex items-center space-x-3 hover-scale">
                   <div className="w-2 h-2 bg-teal-400 rounded-full"></div>
-                  <span>Expert knowledge of European systems</span>
-                </li>
-                <li className="flex items-center space-x-3 hover-scale">
-                  <div className="w-2 h-2 bg-teal-400 rounded-full"></div>
-                  <span>Personalized guidance for each student</span>
+                  <span>5 Years of Excellence in IT & BPO Services</span>
                 </li>
               </ul>
             </div>

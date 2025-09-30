@@ -8,7 +8,7 @@ import { useNavigate } from "react-router-dom";
 const Hero = () => {
   const navigate = useNavigate();
   return (
-    <section className="relative min-h-screen flex items-center overflow-hidden bg-white dark:bg-neutral-950">
+    <section className="mt-5 relative min-h-screen flex items-center overflow-hidden bg-white dark:bg-neutral-950">
       {/* Background Gradient & Animated Paths */}
       <div className="absolute inset-0">
         <div className="absolute inset-0 bg-gradient-hero opacity-5"></div>
@@ -26,12 +26,26 @@ const Hero = () => {
                   {" "}
                   European{" "}
                 </span>
-                Education
+                Education,
+                <span className="bg-gradient-to-r from-cyan-400 to-teal-400 bg-clip-text text-transparent">
+                  {" "}
+                  Immigration,{" "}
+                </span>
+                <span className="bg-gradient-to-r from-cyan-400 to-teal-400 bg-clip-text text-transparent">
+                  {" "}
+                  IT,{" "}
+                </span>
+                <span className="bg-gradient-to-r from-cyan-400 to-teal-400 bg-clip-text text-transparent">
+                  {" "}
+                  BPO{" "}
+                </span>
+                Services
               </h1>
               <p className="text-lg md:text-xl text-gray-600 leading-relaxed">
                 Expert visa consultation for studying in Germany, UK, Latvia and
                 France. We've helped over 1,000 students achieve their European
-                education dreams.
+                education dreams. Additionally, we provide top-notch IT and BPO
+                services to global clients.
               </p>
             </div>
 
@@ -40,6 +54,10 @@ const Hero = () => {
                 "99% visa success rate",
                 "Expert guidance for 4 top destinations",
                 "End-to-end application support",
+                "5+ years of IT service excellence",
+                "10+ IT projects delivered",
+                "5+ years of BPO service excellence",
+                "99% customer retention rate",
               ].map((benefit, index) => (
                 <div key={index} className="flex items-center space-x-3">
                   <CheckCircle className="h-5 w-5 text-cyan-400 flex-shrink-0" />
