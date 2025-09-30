@@ -12,6 +12,7 @@ import NotFound from "./pages/NotFound";
 import ITServices from "./pages/IT";
 import ImmigrationServices from "./pages/ImmigrationServices";
 import CountryServices from "./components/CountryServices";
+import BPOServices from "./pages/BPOservices";
 import Country from "./pages/Country";
 
 const queryClient = new QueryClient();
@@ -31,6 +32,8 @@ const App = () => (
           <Route path="*" element={<Layout><NotFound /></Layout>} />
           <Route path="/it-services" element={<Layout><ITServices /></Layout>} />
           <Route path="immigration-services" element={<Layout><ImmigrationServices /></Layout>} />
+          <Route path="bpo-services" element={<Layout><BPOServices /></Layout>} />
+          
         </Routes>
       </BrowserRouter>
     </TooltipProvider>

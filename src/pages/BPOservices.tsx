@@ -1,0 +1,95 @@
+import { useEffect } from "react"
+import { fadeInUp } from "@/components/ui/motion"
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
+
+const BPOServices = () => {
+  useEffect(() => {
+    document.title = "BPO Services - Believion"
+  }, [])
+
+  return (
+    <div>
+      <section className="pt-32 pb-20 bg-gradient-subtle">
+        <div className="container mx-auto px-4">
+          <div className={`text-center mb-16 ${fadeInUp}`}>
+            <h1 className="text-4xl md:text-6xl font-bold text-blue-600 mb-6">
+              BPO <span className="bg-gradient-to-r from-cyan-400 to-teal-400 bg-clip-text text-transparent">Services</span>
+            </h1>
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+              Comprehensive Business Process Outsourcing solutions tailored to your needs
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-16 bg-white">
+        <div className="container mx-auto px-4">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <Card className="h-full">
+              <CardHeader>
+                <CardTitle className="text-2xl text-blue-600">Front Office BPO</CardTitle>
+                <CardDescription className="text-lg">(Customer-Facing)</CardDescription>
+              </CardHeader>
+              <CardContent>
+                <div className="space-y-4">
+                  <div>
+                    <h4 className="font-semibold text-gray-800 mb-2">Customer Support:</h4>
+                    <p className="text-gray-600">Call centers, email/chat support, helpdesk services.</p>
+                  </div>
+                  <div>
+                    <h4 className="font-semibold text-gray-800 mb-2">Technical Support:</h4>
+                    <p className="text-gray-600">IT troubleshooting, software support.</p>
+                  </div>
+                  <div>
+                    <h4 className="font-semibold text-gray-800 mb-2">Sales & Marketing Support:</h4>
+                    <p className="text-gray-600">Telemarketing, lead generation, market research.</p>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card className="h-full">
+              <CardHeader>
+                <CardTitle className="text-2xl text-blue-600">Back Office BPO</CardTitle>
+                <CardDescription className="text-lg">(Internal Processes)</CardDescription>
+              </CardHeader>
+              <CardContent>
+                <div className="space-y-4">
+                  <div>
+                    <h4 className="font-semibold text-gray-800 mb-2">Finance & Accounting:</h4>
+                    <p className="text-gray-600">Bookkeeping, payroll, invoicing.</p>
+                  </div>
+                  <div>
+                    <h4 className="font-semibold text-gray-800 mb-2">HR Services:</h4>
+                    <p className="text-gray-600">Recruitment, employee data management, payroll processing.</p>
+                  </div>
+                  <div>
+                    <h4 className="font-semibold text-gray-800 mb-2">IT Services:</h4>
+                    <p className="text-gray-600">Data entry, software maintenance, database management.</p>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card className="h-full">
+              <CardHeader>
+                <CardTitle className="text-2xl text-blue-600">Knowledge Process Outsourcing</CardTitle>
+                <CardDescription className="text-lg">(KPO)</CardDescription>
+              </CardHeader>
+              <CardContent>
+                <div className="space-y-4">
+                  <div>
+                    <h4 className="font-semibold text-gray-800 mb-2">Specialized Services:</h4>
+                    <p className="text-gray-600">Advanced and specialized services like research, analytics, legal process outsourcing, and financial analysis.</p>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+};
+
+export default BPOServices;

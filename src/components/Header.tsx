@@ -36,24 +36,24 @@ const Header = () => {
           </div>
 
           <nav className="hidden md:flex items-center space-x-6 lg:space-x-8">
-            <DropdownMenu>
-              <DropdownMenuTrigger className="flex items-center text-gray-800 hover:text-blue-600 transition-colors hover-scale text-sm md:text-base">
-                Services <ChevronDown className="ml-1 h-4 w-4" />
-              </DropdownMenuTrigger>
-              <DropdownMenuContent>
-                <DropdownMenuItem>
-                  <a href="/immigration-services" className="w-full">
-                    Immigration Services
-                  </a>
-                </DropdownMenuItem>
-                <DropdownMenuItem>
-                  <a href="/it-services" className="w-full">
-                    IT Services
-                  </a>
-                </DropdownMenuItem>
-              </DropdownMenuContent>
-            </DropdownMenu>
-
+            <a
+              href="/immigration-services"
+              className="text-gray-800 hover:text-blue-600 transition-colors hover-scale text-sm md:text-base"
+            >
+              Immigration Services
+            </a>
+            <a
+              href="/it-services"
+              className="text-gray-800 hover:text-blue-600 transition-colors hover-scale text-sm md:text-base"
+            >
+              IT Services
+            </a>
+            <a
+              href="/bpo-services"
+              className="text-gray-800 hover:text-blue-600 transition-colors hover-scale text-sm md:text-base"
+            >
+              BPO Services
+            </a>
             <a
               href="/country"
               className="text-gray-800 hover:text-blue-600 transition-colors hover-scale text-sm md:text-base"
@@ -108,37 +108,23 @@ const Header = () => {
         {isMenuOpen && (
           <div className="md:hidden mt-4 pb-4 border-t border-border pt-4">
             <div className="flex flex-col space-y-4">
-              <div className="flex flex-col space-y-2">
-                <div className="flex items-center justify-between">
-                  <span className="text-gray-800 py-2 text-base">Services</span>
-                  <ChevronDown className="h-4 w-4 text-gray-800" />
-                </div>
-                <div className="ml-4 flex flex-col space-y-2">
-                  <a
-                    href="/immigration-services"
-                    className="text-gray-800 hover:text-blue-600 transition-colors hover-scale py-2 text-base"
-                  >
-                    Immigration Services
-                  </a>
-                  <a
-                    href="/it-services"
-                    className="text-gray-800 hover:text-blue-600 transition-colors hover-scale py-2 text-base"
-                  >
-                    IT Services
-                  </a>
-                </div>
-              </div>
               <a
                 href="/immigration-services"
                 className="text-gray-800 hover:text-blue-600 transition-colors hover-scale py-2 text-base"
               >
-                Immigration
+                Immigration Services
               </a>
               <a
                 href="/it-services"
                 className="text-gray-800 hover:text-blue-600 transition-colors hover-scale py-2 text-base"
               >
                 IT Services
+              </a>
+              <a
+                href="/bpo-services"
+                className="text-gray-800 hover:text-blue-600 transition-colors hover-scale py-2 text-base"
+              >
+                BPO Services
               </a>
               <a
                 href="/country"
