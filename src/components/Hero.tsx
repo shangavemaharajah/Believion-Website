@@ -20,27 +20,14 @@ const Hero = () => {
           {/* Left Side */}
           <div className={`space-y-6 lg:space-y-8 ${fadeInLeft}`}>
             <div className="space-y-4">
-              <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-blue-600 leading-tight">
-                Your Gateway to
+              <h1 className="text-3xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-blue-600 leading-tight">
+                Transforming Dreams into Reality - 
                 <span className="bg-gradient-to-r from-cyan-400 to-teal-400 bg-clip-text text-transparent">
                   {" "}
-                  European{" "}
+                  Europe Education, Immigration, Tech & BPO Solutions.,{" "}
                 </span>
-                Education,
-                <span className="bg-gradient-to-r from-cyan-400 to-teal-400 bg-clip-text text-transparent">
-                  {" "}
-                  Immigration,{" "}
-                </span>
-                <span className="bg-gradient-to-r from-cyan-400 to-teal-400 bg-clip-text text-transparent">
-                  {" "}
-                  IT,{" "}
-                </span>
-                <span className="bg-gradient-to-r from-cyan-400 to-teal-400 bg-clip-text text-transparent">
-                  {" "}
-                  BPO{" "}
-                </span>
-                Services
               </h1>
+              
               <p className="text-lg md:text-xl text-gray-600 leading-relaxed">
                 Expert visa consultation for studying in Germany, UK, Latvia and
                 France. We've helped over 1,000 students achieve their European

@@ -13,8 +13,8 @@ const Footer = () => {
               <img src={logo} alt="Believion Logo" className="h-8 w-8 md:h-10 md:w-10" />
               <span className="text-lg md:text-xl font-bold">Believion</span>
             </div>
-             <p className="text-gray-300 text-sm md:text-base">
-               Your trusted partner for European student visa consultation with 5 years of experience and 100% scholarship opportunities.
+             <p className="text-white text-sm md:text-base">
+               Transforming Dreams into Reality - Europe Education, Immigration, Tech & BPO Solutions.
              </p>
             <div className="flex space-x-3 md:space-x-4">
               <a href="https://www.facebook.com/Believionlk?mibextid=ZbWKwL" target="_blank" rel="noopener noreferrer" className="w-8 h-8 md:w-10 md:h-10 bg-cyan-400/20 rounded-full flex items-center justify-center hover:bg-cyan-400/30 transition-colors hover-scale">
@@ -29,19 +29,19 @@ const Footer = () => {
           <div className={fadeInUp}>
             <h3 className="text-base md:text-lg font-semibold mb-3 md:mb-4 text-cyan-400">Countries</h3>
             <ul className="space-y-2">
-              <li><a href="#" className="text-gray-300 hover:text-cyan-400 transition-colors hover-scale text-sm">Germany Visa</a></li>
-              <li><a href="#" className="text-gray-300 hover:text-cyan-400 transition-colors hover-scale text-sm">UK Visa</a></li>
-              <li><a href="#" className="text-gray-300 hover:text-cyan-400 transition-colors hover-scale text-sm">France Visa</a></li>
-              <li><a href="#" className="text-gray-300 hover:text-cyan-400 transition-colors hover-scale text-sm">Latvia Visa</a></li>
+              <li><a href="#" className="text-white hover:text-cyan-400 transition-colors hover-scale text-sm">Germany </a></li>
+              <li><a href="#" className="text-white hover:text-cyan-400 transition-colors hover-scale text-sm">United Kingdom </a></li>
+              <li><a href="#" className="text-white hover:text-cyan-400 transition-colors hover-scale text-sm">France </a></li>
+              <li><a href="#" className="text-white hover:text-cyan-400 transition-colors hover-scale text-sm">Latvia </a></li>
             </ul>
           </div>
           
           <div className={fadeInUp}>
             <h3 className="text-base md:text-lg font-semibold mb-3 md:mb-4 text-cyan-400">Services</h3>
             <ul className="space-y-2">
-              <li><a href="/immigration-services" className="text-gray-300 hover:text-cyan-400 transition-colors hover-scale text-sm">Immigration Services</a></li>
-              <li><a href="/it-services" className="text-gray-300 hover:text-cyan-400 transition-colors hover-scale text-sm">IT Services</a></li>
-              <li><a href="/bpo-services" className="text-gray-300 hover:text-cyan-400 transition-colors hover-scale text-sm">BPO Services</a></li>
+              <li><a href="/immigration-services" className="text-white hover:text-cyan-400 transition-colors hover-scale text-sm">Immigration Services</a></li>
+              <li><a href="/it-services" className="text-white hover:text-cyan-400 transition-colors hover-scale text-sm">IT Services</a></li>
+              <li><a href="/bpo-services" className="text-white hover:text-cyan-400 transition-colors hover-scale text-sm">BPO Services</a></li>
             </ul>
           </div>
           
@@ -50,28 +50,28 @@ const Footer = () => {
             <ul className="space-y-3">
                <li className="flex items-center space-x-2 hover-scale">
                  <Phone className="h-4 w-4 text-cyan-400" />
-                 <span className="text-gray-300 text-sm">+94 74 080 4612</span>
+                 <span className="text-white text-sm">+94 74 080 4612</span>
                </li>
               <li className="flex items-center space-x-2 hover-scale">
                 <Mail className="h-4 w-4 text-cyan-400" />
-                <span className="text-gray-300 text-sm">info@believion.lk</span>
+                <span className="text-white text-sm">info@believion.lk</span>
               </li>
                <li className="flex items-center space-x-2 hover-scale">
                  <MapPin className="h-4 w-4 text-cyan-400" />
-                 <span className="text-gray-300 text-sm">Main Street Kalmunai -02</span>
+                 <span className="text-white text-sm">Main Street Kalmunai -02</span>
                </li>
             </ul>
           </div>
         </div>
         
         <div className={`border-t border-cyan-400/30 mt-8 md:mt-12 pt-6 md:pt-8 flex flex-col md:flex-row justify-between items-center ${fadeInUp}`}>
-          <p className="text-gray-300 text-xs md:text-sm">
+          <p className="text-white text-xs md:text-sm">
             © 2024 Believion. All rights reserved.
           </p>
           <div className="flex flex-wrap justify-center gap-4 mt-4 md:mt-0">
-            <a href="#" className="text-gray-300 hover:text-cyan-400 text-xs md:text-sm transition-colors hover-scale">Privacy Policy</a>
-            <a href="#" className="text-gray-300 hover:text-cyan-400 text-xs md:text-sm transition-colors hover-scale">Terms of Service</a>
-            <a href="#" className="text-gray-300 hover:text-cyan-400 text-xs md:text-sm transition-colors hover-scale">Cookie Policy</a>
+            <a href="#" className="text-white hover:text-cyan-400 text-xs md:text-sm transition-colors hover-scale">Privacy Policy</a>
+            <a href="#" className="text-white hover:text-cyan-400 text-xs md:text-sm transition-colors hover-scale">Terms of Service</a>
+            <a href="#" className="text-white hover:text-cyan-400 text-xs md:text-sm transition-colors hover-scale">Cookie Policy</a>
           </div>
         </div>
       </div>
