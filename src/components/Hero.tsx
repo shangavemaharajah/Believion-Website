@@ -83,7 +83,7 @@ const Hero = () => {
             <img
               src={heroImage}
               alt="Students pursuing European education opportunities"
-              className="relative rounded-xl lg:rounded-2xl shadow-elegant w-[950px] h-[450px] object-cover hover-lift"
+              className="relative rounded-xl lg:rounded-2xl shadow-elegant w-[950px] h-[350px] object-cover hover-lift"
             />
           </div>
         </div>
