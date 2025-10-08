@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, CheckCircle } from "lucide-react";
-import heroImage from "@/assets/hero-consultation.jpg";
+import heroImage from "@/assets/bele 2 - Edited.png";
 import { BackgroundPaths } from "@/components/ui/background-paths";
 import { fadeInLeft, fadeInRight } from "@/components/ui/motion";
 import { useNavigate } from "react-router-dom";
@@ -21,13 +21,13 @@ const Hero = () => {
           <div className={`space-y-6 lg:space-y-8 ${fadeInLeft}`}>
             <div className="space-y-4">
               <h1 className="text-3xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-blue-600 leading-tight">
-                Transforming Dreams into Reality - 
+                Transforming Dreams into Reality -
                 <span className="bg-gradient-to-r from-cyan-400 to-teal-400 bg-clip-text text-transparent">
                   {" "}
                   Europe Education, Immigration, Tech & BPO Solutions.{" "}
                 </span>
               </h1>
-              
+
               <p className="text-lg md:text-xl text-gray-600 leading-relaxed">
                 Expert visa consultation for studying in Germany, UK, Latvia and
                 France. We've helped over 1,000 students achieve their European
@@ -48,7 +48,9 @@ const Hero = () => {
               ].map((benefit, index) => (
                 <div key={index} className="flex items-center space-x-3">
                   <CheckCircle className="h-5 w-5 text-cyan-400 flex-shrink-0" />
-                  <span className="text-gray-800 text-base md:text-lg">{benefit}</span>
+                  <span className="text-gray-800 text-base md:text-lg">
+                    {benefit}
+                  </span>
                 </div>
               ))}
             </div>
@@ -81,7 +83,7 @@ const Hero = () => {
             <img
               src={heroImage}
               alt="Students pursuing European education opportunities"
-              className="relative rounded-xl lg:rounded-2xl shadow-elegant w-full h-auto object-cover hover-lift"
+              className="relative rounded-xl lg:rounded-2xl shadow-elegant w-[950px] h-[450px] object-cover hover-lift"
             />
           </div>
         </div>
