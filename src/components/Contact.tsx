@@ -1,5 +1,5 @@
-import React, { useRef } from "react"
-import emailjs from "emailjs-com"
+import React, { useRef, useState } from "react"
+import emailjs from "@emailjs/browser"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
@@ -12,29 +12,130 @@ import { fadeInUp, fadeInLeft, fadeInRight } from "@/components/ui/motion"
 
 const Contact = () => {
   const form = useRef<HTMLFormElement>(null)
+  const [errors, setErrors] = useState<Record<string, string>>({})
+  const [isSubmitting, setIsSubmitting] = useState(false)
+
+  // Validation functions
+  const validateEmail = (email: string) => {
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+    return emailRegex.test(email)
+  }
+
+  const validatePhone = (phone: string) => {
+    // Basic phone validation - allows + followed by digits, spaces, and hyphens
+    const phoneRegex = /^\+?[0-9\s\-\(\)]{10,}$/
+    return phoneRegex.test(phone)
+  }
+
+  const validateForm = () => {
+    if (!form.current) return false
+
+    const formData = new FormData(form.current)
+    const newErrors: Record<string, string> = {}
+    let isValid = true
+
+    // Validate first name
+    const firstName = formData.get('first_name') as string
+    if (!firstName || firstName.trim() === '') {
+      newErrors.first_name = "First name is required"
+      isValid = false
+    }
+
+    // Validate last name
+    const lastName = formData.get('last_name') as string
+    if (!lastName || lastName.trim() === '') {
+      newErrors.last_name = "Last name is required"
+      isValid = false
+    }
+
+    // Validate email
+    const email = formData.get('email') as string
+    if (!email || email.trim() === '') {
+      newErrors.email = "Email is required"
+      isValid = false
+    } else if (!validateEmail(email)) {
+      newErrors.email = "Please enter a valid email address"
+      isValid = false
+    }
+
+    // Validate phone
+    const phone = formData.get('phone') as string
+    if (!phone || phone.trim() === '') {
+      newErrors.phone = "Phone number is required"
+      isValid = false
+    } else if (!validatePhone(phone)) {
+      newErrors.phone = "Please enter a valid phone number"
+      isValid = false
+    }
+
+    // Validate country
+    const country = formData.get('country') as string
+    if (!country || country === "Select a country") {
+      newErrors.country = "Please select a country"
+      isValid = false
+    }
+
+    // Validate message
+    const message = formData.get('message') as string
+    if (!message || message.trim() === '') {
+      newErrors.message = "Message is required"
+      isValid = false
+    } else if (message.trim().length < 10) {
+      newErrors.message = "Message must be at least 10 characters long"
+      isValid = false
+    }
+
+    setErrors(newErrors)
+    return isValid
+  }
 
   const sendEmail = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault()
 
+    if (!validateForm()) {
+      return
+    }
+
     if (!form.current) return
 
+    setIsSubmitting(true)
+
+    // Collect all form data
+    const formData = new FormData(form.current)
+    const templateParams = {
+      first_name: formData.get('first_name'),
+      last_name: formData.get('last_name'),
+      email: formData.get('email'),
+      phone: formData.get('phone'),
+      country: formData.get('country'),
+      message: formData.get('message'),
+      to_email: 'info@believion.lk', // The recipient's email
+      from_name: `${formData.get('first_name')} ${formData.get('last_name')}`,
+      reply_to: formData.get('email')
+    }
+
     emailjs
-      .sendForm(
-        "service_93ajdvq", 
-        "template_5af3rzk", 
-        form.current,
+      .send(
+        "service_93ajdvq",
+        "template_4q7up0s",
+        templateParams,
         "cmN06HI0bHC8wFVFR"
       )
       .then(
-        () => {
+        (result) => {
+          console.log("✅ Message sent successfully:", result.text)
           alert("✅ Message sent successfully!")
           form.current?.reset()
+          setErrors({})
         },
         (error) => {
           console.error("❌ Failed to send message:", error.text)
           alert("❌ Something went wrong. Please try again.")
         }
       )
+      .finally(() => {
+        setIsSubmitting(false)
+      })
   }
 
   return (
@@ -134,27 +235,59 @@ const Contact = () => {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
                     <label className="text-sm font-medium text-blue-600 mb-2 block">First Name</label>
-                    <Input name="first_name" placeholder="John" required />
+                    <Input
+                      name="first_name"
+                      placeholder="John"
+                      className={errors.first_name ? "border-red-500" : ""}
+                    />
+                    {errors.first_name && (
+                      <p className="text-red-500 text-sm mt-1">{errors.first_name}</p>
+                    )}
                   </div>
                   <div>
                     <label className="text-sm font-medium text-blue-600 mb-2 block">Last Name</label>
-                    <Input name="last_name" placeholder="Doe" required />
+                    <Input
+                      name="last_name"
+                      placeholder="Doe"
+                      className={errors.last_name ? "border-red-500" : ""}
+                    />
+                    {errors.last_name && (
+                      <p className="text-red-500 text-sm mt-1">{errors.last_name}</p>
+                    )}
                   </div>
                 </div>
 
                 <div>
                   <label className="text-sm font-medium text-blue-600 mb-2 block">Email</label>
-                  <Input type="email" name="email" placeholder="john@example.com" required />
+                  <Input
+                    type="email"
+                    name="email"
+                    placeholder="john@example.com"
+                    className={errors.email ? "border-red-500" : ""}
+                  />
+                  {errors.email && (
+                    <p className="text-red-500 text-sm mt-1">{errors.email}</p>
+                  )}
                 </div>
 
                 <div>
                   <label className="text-sm font-medium text-blue-600 mb-2 block">Phone Number</label>
-                  <Input name="phone" placeholder="+94 7X XXX XXXX" required />
+                  <Input
+                    name="phone"
+                    placeholder="+94 7X XXX XXXX"
+                    className={errors.phone ? "border-red-500" : ""}
+                  />
+                  {errors.phone && (
+                    <p className="text-red-500 text-sm mt-1">{errors.phone}</p>
+                  )}
                 </div>
 
                 <div>
                   <label className="text-sm font-medium text-blue-600 mb-2 block">Preferred Country</label>
-                  <select name="country" className="w-full p-3 border border-gray-300 rounded-md bg-white" required>
+                  <select
+                    name="country"
+                    className={`w-full p-3 border rounded-md bg-white ${errors.country ? "border-red-500" : "border-gray-300"}`}
+                  >
                     <option>Select a country</option>
                     <option>Germany</option>
                     <option>United Kingdom</option>
@@ -162,6 +295,9 @@ const Contact = () => {
                     <option>Latvia</option>
                     <option>Other/Multiple</option>
                   </select>
+                  {errors.country && (
+                    <p className="text-red-500 text-sm mt-1">{errors.country}</p>
+                  )}
                 </div>
 
                 <div>
@@ -169,13 +305,21 @@ const Contact = () => {
                   <Textarea
                     name="message"
                     placeholder="Tell us about your educational goals..."
-                    className="min-h-[120px]"
-                    required
+                    className={`min-h-[120px] ${errors.message ? "border-red-500" : ""}`}
                   />
+                  {errors.message && (
+                    <p className="text-red-500 text-sm mt-1">{errors.message}</p>
+                  )}
                 </div>
 
-                <Button type="submit" variant="hero" size="lg" className="w-full">
-                  Book Free Consultation
+                <Button
+                  type="submit"
+                  variant="hero"
+                  size="lg"
+                  className="w-full"
+                  disabled={isSubmitting}
+                >
+                  {isSubmitting ? "Sending..." : "Book Free Consultation"}
                 </Button>
 
                 <p className="text-xs text-gray-600 text-center">
