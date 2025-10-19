@@ -116,10 +116,10 @@ const Contact = () => {
 
     emailjs
       .send(
-        "service_93ajdvq",
-        "template_4q7up0s",
+        "service_mchqgsh",
+        "template_4oxawwd",
         templateParams,
-        "cmN06HI0bHC8wFVFR"
+        "8R03aF_3p2kuPc3Kz"
       )
       .then(
         (result) => {
