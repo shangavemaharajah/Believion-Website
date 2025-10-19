@@ -4,10 +4,9 @@ import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
 import TelephoneSolidRounded from "./icons copy/contact/TelephoneSolidRounded"
-import MessageMultiple01SolidRounded from "./icons copy/contact/MessageMultiple01SolidRounded"
+import Mail02SolidRounded from "./icons copy/Team/Mail02SolidRounded"
 import Location05SolidRounded from "./icons copy/contact/Location05SolidRounded"
 import Clock01SolidRounded from "./icons copy/contact/Clock01SolidRounded"
-import Mail02SolidRounded from "./icons copy/Team/Mail02SolidRounded"
 import { fadeInUp, fadeInLeft, fadeInRight } from "@/components/ui/motion"
 
 const Contact = () => {
@@ -15,15 +14,15 @@ const Contact = () => {
   const [errors, setErrors] = useState<Record<string, string>>({})
   const [isSubmitting, setIsSubmitting] = useState(false)
 
-  // Validation functions
+  // Email validation
   const validateEmail = (email: string) => {
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
     return emailRegex.test(email)
   }
 
+  // Sri Lankan phone validation: must start with +94 and followed by 9 digits only
   const validatePhone = (phone: string) => {
-    // Basic phone validation - allows + followed by digits, spaces, and hyphens
-    const phoneRegex = /^\+?[0-9\s\-\(\)]{10,}$/
+    const phoneRegex = /^\+94\d{9}$/
     return phoneRegex.test(phone)
   }
 
@@ -34,23 +33,23 @@ const Contact = () => {
     const newErrors: Record<string, string> = {}
     let isValid = true
 
-    // Validate first name
-    const firstName = formData.get('first_name') as string
-    if (!firstName || firstName.trim() === '') {
+    // First name
+    const firstName = formData.get("first_name") as string
+    if (!firstName || firstName.trim() === "") {
       newErrors.first_name = "First name is required"
       isValid = false
     }
 
-    // Validate last name
-    const lastName = formData.get('last_name') as string
-    if (!lastName || lastName.trim() === '') {
+    // Last name
+    const lastName = formData.get("last_name") as string
+    if (!lastName || lastName.trim() === "") {
       newErrors.last_name = "Last name is required"
       isValid = false
     }
 
-    // Validate email
-    const email = formData.get('email') as string
-    if (!email || email.trim() === '') {
+    // Email
+    const email = formData.get("email") as string
+    if (!email || email.trim() === "") {
       newErrors.email = "Email is required"
       isValid = false
     } else if (!validateEmail(email)) {
@@ -58,26 +57,26 @@ const Contact = () => {
       isValid = false
     }
 
-    // Validate phone
-    const phone = formData.get('phone') as string
-    if (!phone || phone.trim() === '') {
+    // Phone
+    const phone = formData.get("phone") as string
+    if (!phone || phone.trim() === "") {
       newErrors.phone = "Phone number is required"
       isValid = false
     } else if (!validatePhone(phone)) {
-      newErrors.phone = "Please enter a valid phone number"
+      newErrors.phone = "Phone must start with +94 and contain 9 digits (e.g. +94711234567)"
       isValid = false
     }
 
-    // Validate country
-    const country = formData.get('country') as string
+    // Country
+    const country = formData.get("country") as string
     if (!country || country === "Select a country") {
       newErrors.country = "Please select a country"
       isValid = false
     }
 
-    // Validate message
-    const message = formData.get('message') as string
-    if (!message || message.trim() === '') {
+    // Message
+    const message = formData.get("message") as string
+    if (!message || message.trim() === "") {
       newErrors.message = "Message is required"
       isValid = false
     } else if (message.trim().length < 10) {
@@ -100,18 +99,17 @@ const Contact = () => {
 
     setIsSubmitting(true)
 
-    // Collect all form data
     const formData = new FormData(form.current)
     const templateParams = {
-      first_name: formData.get('first_name'),
-      last_name: formData.get('last_name'),
-      email: formData.get('email'),
-      phone: formData.get('phone'),
-      country: formData.get('country'),
-      message: formData.get('message'),
-      to_email: 'info@believion.lk', // The recipient's email
-      from_name: `${formData.get('first_name')} ${formData.get('last_name')}`,
-      reply_to: formData.get('email')
+      first_name: formData.get("first_name"),
+      last_name: formData.get("last_name"),
+      email: formData.get("email"),
+      phone: formData.get("phone"),
+      country: formData.get("country"),
+      message: formData.get("message"),
+      to_email: "info@believion.lk",
+      from_name: `${formData.get("first_name")} ${formData.get("last_name")}`,
+      reply_to: formData.get("email"),
     }
 
     emailjs
@@ -274,7 +272,7 @@ const Contact = () => {
                   <label className="text-sm font-medium text-blue-600 mb-2 block">Phone Number</label>
                   <Input
                     name="phone"
-                    placeholder="+94 7X XXX XXXX"
+                    placeholder="+94711234567"
                     className={errors.phone ? "border-red-500" : ""}
                   />
                   {errors.phone && (
