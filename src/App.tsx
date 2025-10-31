@@ -31,7 +31,7 @@ const App = () => (
           <Route path="/country" element={<Layout><Country /></Layout>} />
           <Route path="*" element={<Layout><NotFound /></Layout>} />
           <Route path="/it-services" element={<Layout><ITServices /></Layout>} />
-          <Route path="migration-services" element={<Layout><MigrationServices /></Layout>} />
+          <Route path="/migration-services" element={<Layout><MigrationServices /></Layout>} />
           <Route path="bpo-services" element={<Layout><BPOServices /></Layout>} />
           
         </Routes>

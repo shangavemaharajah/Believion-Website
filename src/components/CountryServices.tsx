@@ -123,7 +123,30 @@ const countries = [
   },
 ]
 
-const CountryCard = ({ country, index }) => {
+interface Country {
+  id: number;
+  name: string;
+  flag: string;
+  visaType: string;
+  processingTime: string;
+  universities: string;
+  tuitionRange: string;
+  rating: number;
+  students: string;
+  popularity: string;
+  highlights: string[];
+  requirements: string[];
+  features: string[];
+  gradient: string;
+  glowColor: string;
+}
+
+interface CountryCardProps {
+  country: Country;
+  index: number;
+}
+
+const CountryCard = ({ country, index }: CountryCardProps) => {
   const [isExpanded, setIsExpanded] = useState(false)
   const [isHovered, setIsHovered] = useState(false)
   const [isLiked, setIsLiked] = useState(false)
