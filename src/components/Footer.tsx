@@ -66,12 +66,11 @@ const Footer = () => {
         
         <div className={`border-t border-cyan-400/30 mt-8 md:mt-12 pt-6 md:pt-8 flex flex-col md:flex-row justify-between items-center ${fadeInUp}`}>
           <p className="text-white text-xs md:text-sm">
-            © 2024 Believion. All rights reserved.
+            © 2025 Believion. All rights reserved.
           </p>
           <div className="flex flex-wrap justify-center gap-4 mt-4 md:mt-0">
-            <a href="#" className="text-white hover:text-cyan-400 text-xs md:text-sm transition-colors hover-scale">Privacy Policy</a>
-            <a href="#" className="text-white hover:text-cyan-400 text-xs md:text-sm transition-colors hover-scale">Terms of Service</a>
-            <a href="#" className="text-white hover:text-cyan-400 text-xs md:text-sm transition-colors hover-scale">Cookie Policy</a>
+            <a href="/privacypolicy" className="text-white hover:text-cyan-400 text-xs md:text-sm transition-colors hover-scale">Privacy Policy</a>
+            <a href="/terms-of-service" className="text-white hover:text-cyan-400 text-xs md:text-sm transition-colors hover-scale">Terms of Service</a>
           </div>
         </div>
       </div>
