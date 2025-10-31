@@ -10,7 +10,7 @@ import Services from "./pages/Services";
 import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
 import ITServices from "./pages/IT";
-import ImmigrationServices from "./pages/ImmigrationServices";
+import MigrationServices from "./pages/MigrationServices";
 import CountryServices from "./components/CountryServices";
 import BPOServices from "./pages/BPOservices";
 import Country from "./pages/Country";
@@ -31,7 +31,7 @@ const App = () => (
           <Route path="/country" element={<Layout><Country /></Layout>} />
           <Route path="*" element={<Layout><NotFound /></Layout>} />
           <Route path="/it-services" element={<Layout><ITServices /></Layout>} />
-          <Route path="immigration-services" element={<Layout><ImmigrationServices /></Layout>} />
+          <Route path="migration-services" element={<Layout><MigrationServices /></Layout>} />
           <Route path="bpo-services" element={<Layout><BPOServices /></Layout>} />
           
         </Routes>

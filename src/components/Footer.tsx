@@ -14,7 +14,7 @@ const Footer = () => {
               <span className="text-lg md:text-xl font-bold">Believion</span>
             </div>
              <p className="text-white text-sm md:text-base">
-               Transforming Dreams into Reality - Europe Education, Immigration, Tech & BPO Solutions.
+               Transforming Dreams into Reality - Europe Education, Migration, Tech & BPO Solutions.
              </p>
             <div className="flex space-x-3 md:space-x-4">
               <a href="https://www.facebook.com/Believionlk?mibextid=ZbWKwL" target="_blank" rel="noopener noreferrer" className="w-8 h-8 md:w-10 md:h-10 bg-cyan-400/20 rounded-full flex items-center justify-center hover:bg-cyan-400/30 transition-colors hover-scale">
@@ -39,7 +39,7 @@ const Footer = () => {
           <div className={fadeInUp}>
             <h3 className="text-base md:text-lg font-semibold mb-3 md:mb-4 text-cyan-400">Services</h3>
             <ul className="space-y-2">
-              <li><a href="/immigration-services" className="text-white hover:text-cyan-400 transition-colors hover-scale text-sm">Immigration Services</a></li>
+              <li><a href="/migration-services" className="text-white hover:text-cyan-400 transition-colors hover-scale text-sm">Migration Services</a></li>
               <li><a href="/it-services" className="text-white hover:text-cyan-400 transition-colors hover-scale text-sm">IT Services</a></li>
               <li><a href="/bpo-services" className="text-white hover:text-cyan-400 transition-colors hover-scale text-sm">BPO Services</a></li>
             </ul>

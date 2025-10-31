@@ -31,7 +31,7 @@ import LatviaImg4 from "@/assets/pexels-vividcafe-681405.jpg"
 
 import { FileText, Users, CheckCircle, Headphones, BookOpen, Plane, Shield, Globe, Clock, Facebook, Linkedin } from "lucide-react"
 
-const ImmigrationServices = () => {
+const MigrationServices = () => {
   const navigate = useNavigate();
 
 const countries = [
@@ -206,7 +206,7 @@ const countries = [
 ]
 
 useEffect(() => {
-document.title = "Immigration Services - Believion"
+document.title = "Migration Services - Believion"
 }, [])
 
 const services = [
@@ -249,7 +249,7 @@ features: ["Refusal analysis", "Appeal preparation", "Reapplication strategy", "
 ]
 
 const benefits = [
-"Expert guidance from experienced immigration consultants",
+"Expert guidance from experienced migration consultants",
 "High success rate across all visa categories",
 "Personalized approach to each case",
 "Up-to-date knowledge of immigration laws",
@@ -264,10 +264,10 @@ return (
     <div className="container mx-auto px-4">
       <div className={`text-center mb-16 ${fadeInUp}`}>
         <h1 className="text-4xl md:text-6xl font-bold text-blue-600 mb-6">
-          Immigration <span className="bg-gradient-to-r from-cyan-400 to-teal-400 bg-clip-text text-transparent">Services</span>
+          Migration <span className="bg-gradient-to-r from-cyan-400 to-teal-400 bg-clip-text text-transparent">Services</span>
         </h1>
         <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-6">
-          Professional immigration services for students, professionals, and families seeking to relocate to Europe
+          Professional migration services for students, professionals, and families seeking to relocate to Europe
         </p>
         <div className="flex justify-center space-x-4">
           <a href="https://www.facebook.com/Believionlk?mibextid=ZbWKwL" target="_blank" rel="noopener noreferrer" className="w-10 h-10 md:w-12 md:h-12 bg-cyan-400/20 rounded-full flex items-center justify-center hover:bg-cyan-400/30 transition-colors hover-scale">
@@ -285,10 +285,10 @@ return (
     <div className="container mx-auto px-4">
       <div className={`text-center mb-12 md:mb-16 ${fadeInUp}`}>
         <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-blue-600 mb-4">
-          Our Immigration Services
+          Our Migration Services
         </h2>
         <p className="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto">
-          Comprehensive support for all your immigration needs to European countries
+          Comprehensive support for all your migration needs to European countries
         </p>
       </div>
       
@@ -324,10 +324,10 @@ return (
     <div className="container mx-auto px-4">
       <div className={`text-center mb-12 md:mb-16 ${fadeInUp}`}>
         <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-blue-600 mb-4">
-          Why Choose Our Immigration Services
+          Why Choose Our Migration Services
         </h2>
         <p className="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto">
-          Experience the difference with our expert immigration consultants
+          Experience the difference with our expert migration consultants
         </p>
       </div>
       
@@ -635,4 +635,4 @@ return (
 );
 };
 
-export default ImmigrationServices;
+export default MigrationServices;

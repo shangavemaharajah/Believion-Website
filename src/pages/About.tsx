@@ -495,7 +495,7 @@ const About = () => {
             >
               <p>
                 We are proud to announce our strategic partnership with Ravana
-                Migration, a leading name in the immigration and education
+                Migration, a leading name in the migration and education
                 consultancy industry. This collaboration brings together two
                 powerhouse organizations with a shared vision of making
                 international education accessible to students worldwide.

@@ -6,7 +6,7 @@ import { fadeInUp } from "@/components/ui/motion"
 const services = [
   {
     icon: Plane,
-    title: "Immigration Services",
+    title: "Migration Services",
     description: "Expert visa consultation and application support for your European education journey",
     features: ["Visa application assistance", "Document preparation", "Interview preparation", "Pre-departure support"]
   },
@@ -33,7 +33,7 @@ const Services = () => {
             Our Services
           </h2>
           <p className="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto">
-            Comprehensive solutions for your education, immigration, IT, and business needs
+            Comprehensive solutions for your education, migration, IT, and business needs
           </p>
         </div>
         

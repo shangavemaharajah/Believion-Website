@@ -37,10 +37,10 @@ const Header = () => {
 
           <nav className="hidden md:flex items-center space-x-6 lg:space-x-8">
             <a
-              href="/immigration-services"
+              href="/migration-services"
               className="text-gray-800 hover:text-blue-600 transition-colors hover-scale text-sm md:text-base"
             >
-              Immigration Services
+              Migration Services
             </a>
             <a
               href="/it-services"
@@ -103,10 +103,10 @@ const Header = () => {
           <div className="md:hidden mt-4 pb-4 border-t border-border pt-4">
             <div className="flex flex-col space-y-4">
               <a
-                href="/immigration-services"
+                href="/migration-services"
                 className="text-gray-800 hover:text-blue-600 transition-colors hover-scale py-2 text-base"
               >
-                Immigration Services
+                Migration Services
               </a>
               <a
                 href="/it-services"

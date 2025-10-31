@@ -24,7 +24,7 @@ const Hero = () => {
                 Transforming Dreams into Reality -
                 <span className="bg-gradient-to-r from-cyan-400 to-teal-400 bg-clip-text text-transparent">
                   {" "}
-                  Europe Education, Immigration, Tech & BPO Solutions.{" "}
+                  Europe Education, Migration, Tech & BPO Solutions.{" "}
                 </span>
               </h1>
 
