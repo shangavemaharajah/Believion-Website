@@ -58,7 +58,7 @@ const Footer = () => {
               </li>
                <li className="flex items-center space-x-2 hover-scale">
                  <MapPin className="h-4 w-4 text-cyan-400" />
-                 <span className="text-white text-sm">Main Street Kalmunai -02</span>
+                 <span className="text-white text-sm">331 Main road pandiruppu, Kalmunai 32300</span>
                </li>
             </ul>
           </div>

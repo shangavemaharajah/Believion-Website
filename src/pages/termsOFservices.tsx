@@ -133,7 +133,7 @@ const TermsOfService = () => {
             <ul className="text-gray-700 space-y-2">
               <li><strong>Email:</strong> info@believion.lk</li>
               <li><strong>Phone:</strong> +94 74 080 4612</li>
-              <li><strong>Address:</strong> Main Street Kalmunai -02</li>
+              <li><strong>Address:</strong> 331 Main road pandiruppu, Kalmunai 32300</li>
             </ul>
           </motion.section>
         </div>

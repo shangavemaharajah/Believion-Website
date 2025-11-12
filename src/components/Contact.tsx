@@ -185,7 +185,7 @@ const Contact = () => {
                     </div>
                     <div>
                       <div className="font-semibold text-blue-600">Address</div>
-                      <div className="text-gray-600">Main Street Kalmunai -02</div>
+                      <div className="text-gray-600">331 Main road pandiruppu, Kalmunai 32300</div>
                     </div>
                   </div>
 
@@ -327,7 +327,76 @@ const Contact = () => {
             </div>
           </div>
         </div>
+
+        {/* MAP SECTION */}
+        <div className={`mt-16 md:mt-20 ${fadeInUp}`}>
+          <div className="text-center mb-8">
+            <h3 className="text-2xl md:text-3xl font-bold text-blue-600 mb-4">Visit Our Office</h3>
+            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+              Come and meet us in person at our office in Kalmunai
+            </p>
+          </div>
+          
+          <div className="rounded-xl overflow-hidden shadow-lg border border-gray-200">
+            <div className="relative w-full h-64 sm:h-80 md:h-96 lg:h-[500px]">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31589.664409209!2d81.818256!3d7.416667!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0:0x0!2zN8KwMjUnMDAuMCJOIDgxwrA0OSUnMDUuNyJF!5e0!3m2!1sen!2slk!4v1690000000000!5m2!1sen!2slk"
+                width="100%"
+                height="100%"
+                style={{ border: 0 }}
+                allowFullScreen
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                title="Believion Office Location"
+                className="absolute inset-0"
+              ></iframe>
+              
+              {/* Custom Red Location Marker */}
+              <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 z-10">
+                <div className="flex flex-col items-center">
+                  {/* Red Marker */}
+                  <div className="relative">
+                    <div className="w-8 h-8 bg-red-600 rounded-full border-4 border-white shadow-lg animate-pulse"></div>
+                    <div className="w-8 h-8 bg-red-600 rounded-full border-4 border-white absolute top-0 left-0 opacity-50 animate-ping"></div>
+                  </div>
+                  {/* Marker Pointer */}
+                  <div className="w-2 h-4 bg-red-600 clip-triangle -mt-1"></div>
+                  
+                  {/* Location Label */}
+                  <div className="mt-2 bg-white px-3 py-2 rounded-lg shadow-lg border border-gray-200 whitespace-nowrap">
+                    <p className="text-sm font-semibold text-red-600">Believion Office</p>
+                    <p className="text-xs text-gray-600">331 Main road pandiruppu</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div className="bg-white p-4 md:p-6">
+              <div className="flex flex-col sm:flex-row justify-between items-center gap-4">
+                <div className="text-center sm:text-left">
+                  <h4 className="font-bold text-blue-600 text-lg">Believion Consultancy</h4>
+                  <p className="text-gray-600">331 Main road pandiruppu, Kalmunai 32300, Sri Lanka</p>
+                </div>
+                <a
+                  href="https://maps.app.goo.gl/rVPVoLVmn5bk2fpV7"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="bg-red-600 hover:bg-red-700 text-white px-6 py-2 rounded-lg font-semibold transition-colors duration-200"
+                >
+                  Open in Google Maps
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
+
+      {/* Custom CSS for triangle pointer */}
+      <style jsx>{`
+        .clip-triangle {
+          clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+        }
+      `}</style>
     </section>
   )
 }
