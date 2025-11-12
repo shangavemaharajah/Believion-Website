@@ -312,7 +312,7 @@ const Contact = () => {
 
                 <Button
                   type="submit"
-                  variant="hero"
+                  variant="default"
                   size="lg"
                   className="w-full"
                   disabled={isSubmitting}
@@ -374,7 +374,7 @@ const Contact = () => {
             <div className="bg-white p-4 md:p-6">
               <div className="flex flex-col sm:flex-row justify-between items-center gap-4">
                 <div className="text-center sm:text-left">
-                  <h4 className="font-bold text-blue-600 text-lg">Believion Consultancy</h4>
+                  <h4 className="font-bold text-blue-600 text-lg">Believion Pvt ltd</h4>
                   <p className="text-gray-600">331 Main road pandiruppu, Kalmunai 32300, Sri Lanka</p>
                 </div>
                 <a
@@ -392,7 +392,7 @@ const Contact = () => {
       </div>
 
       {/* Custom CSS for triangle pointer */}
-      <style jsx>{`
+      <style>{`
         .clip-triangle {
           clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
         }
