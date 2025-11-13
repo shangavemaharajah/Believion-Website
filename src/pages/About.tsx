@@ -32,7 +32,7 @@ const About = () => {
     {
       icon: GlobeSolidRounded,
       value: "4",
-      label: "European Countries Covered",
+      label: "All  Countries Covered",
     },
     {
       icon: AiWebBrowsingSolidRounded,
@@ -55,7 +55,7 @@ const About = () => {
     {
       title: "Expertise & Excellence",
       description:
-        "Our team of seasoned professionals brings in-depth knowledge of European education systems and visa requirements.",
+        "Our team of seasoned professionals brings in-depth knowledge of All  education systems and visa requirements.",
     },
     {
       title: "Transparency & Integrity",
@@ -90,13 +90,17 @@ const About = () => {
               </span>
             </h1>
             <p className="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto mb-6">
-              Your trusted partner in realizing European education dreams. We
-              specialize in visa consultation, IT services and consultancy and application support for
-              students aspiring to study in Germany, UK, France, and Latvia.
+              Your trusted partner in realizing All  education dreams. We
+              specialize in visa consultation, IT services and consultancy and
+              application support for students aspiring to study in Germany, UK,
+              France, and Latvia.
             </p>
           </div>
 
-          {/* Achievements */}
+          {/* Education Consultancy Achievements */}
+          <div className="text-center mb-8">
+            <h3 className="text-2xl font-semibold text-blue-600">Education Consultancy Achievements</h3>
+          </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 mb-12 md:mb-16 animate-stagger">
             {achievements.map((achievement, index) => (
               <GradientCard
@@ -119,10 +123,11 @@ const About = () => {
           </div>
 
           {/* IT Services Statistics */}
+          <div className="text-center mb-8">
+            <h3 className="text-2xl font-semibold text-blue-600">IT Services Statistics</h3>
+          </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 mb-12 md:mb-16 animate-stagger">
-            <GradientCard
-              className="text-center border-0 shadow-elegant hover-lift"
-            >
+            <GradientCard className="text-center border-0 shadow-elegant hover-lift">
               <CardContent className="pt-6">
                 <div className="mx-auto mb-4 p-3 bg-gradient-to-r from-cyan-400 to-teal-400 rounded-full w-fit hover-scale">
                   <UserGroupSolidRounded className="h-5 w-5 md:h-6 md:w-6 text-white" />
@@ -135,9 +140,7 @@ const About = () => {
                 </div>
               </CardContent>
             </GradientCard>
-            <GradientCard
-              className="text-center border-0 shadow-elegant hover-lift"
-            >
+            <GradientCard className="text-center border-0 shadow-elegant hover-lift">
               <CardContent className="pt-6">
                 <div className="mx-auto mb-4 p-3 bg-gradient-to-r from-cyan-400 to-teal-400 rounded-full w-fit hover-scale">
                   <AiWebBrowsingSolidRounded className="h-5 w-5 md:h-6 md:w-6 text-white" />
@@ -150,9 +153,7 @@ const About = () => {
                 </div>
               </CardContent>
             </GradientCard>
-            <GradientCard
-              className="text-center border-0 shadow-elegant hover-lift"
-            >
+            <GradientCard className="text-center border-0 shadow-elegant hover-lift">
               <CardContent className="pt-6">
                 <div className="mx-auto mb-4 p-3 bg-gradient-to-r from-cyan-400 to-teal-400 rounded-full w-fit hover-scale">
                   <GlobeSolidRounded className="h-5 w-5 md:h-6 md:w-6 text-white" />
@@ -165,9 +166,7 @@ const About = () => {
                 </div>
               </CardContent>
             </GradientCard>
-            <GradientCard
-              className="text-center border-0 shadow-elegant hover-lift"
-            >
+            <GradientCard className="text-center border-0 shadow-elegant hover-lift">
               <CardContent className="pt-6">
                 <div className="mx-auto mb-4 p-3 bg-gradient-to-r from-cyan-400 to-teal-400 rounded-full w-fit hover-scale">
                   <FavouriteSolidRounded className="h-5 w-5 md:h-6 md:w-6 text-white" />
@@ -183,10 +182,11 @@ const About = () => {
           </div>
 
           {/* BPO Services Statistics */}
+          <div className="text-center mb-8">
+            <h3 className="text-2xl font-semibold text-blue-600">BPO Services Statistics</h3>
+          </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 mb-12 md:mb-16 animate-stagger">
-            <GradientCard
-              className="text-center border-0 shadow-elegant hover-lift"
-            >
+            <GradientCard className="text-center border-0 shadow-elegant hover-lift">
               <CardContent className="pt-6">
                 <div className="mx-auto mb-4 p-3 bg-gradient-to-r from-cyan-400 to-teal-400 rounded-full w-fit hover-scale">
                   <UserGroupSolidRounded className="h-5 w-5 md:h-6 md:w-6 text-white" />
@@ -199,9 +199,7 @@ const About = () => {
                 </div>
               </CardContent>
             </GradientCard>
-            <GradientCard
-              className="text-center border-0 shadow-elegant hover-lift"
-            >
+            <GradientCard className="text-center border-0 shadow-elegant hover-lift">
               <CardContent className="pt-6">
                 <div className="mx-auto mb-4 p-3 bg-gradient-to-r from-cyan-400 to-teal-400 rounded-full w-fit hover-scale">
                   <AiWebBrowsingSolidRounded className="h-5 w-5 md:h-6 md:w-6 text-white" />
@@ -214,9 +212,7 @@ const About = () => {
                 </div>
               </CardContent>
             </GradientCard>
-            <GradientCard
-              className="text-center border-0 shadow-elegant hover-lift"
-            >
+            <GradientCard className="text-center border-0 shadow-elegant hover-lift">
               <CardContent className="pt-6">
                 <div className="mx-auto mb-4 p-3 bg-gradient-to-r from-cyan-400 to-teal-400 rounded-full w-fit hover-scale">
                   <GlobeSolidRounded className="h-5 w-5 md:h-6 md:w-6 text-white" />
@@ -229,9 +225,7 @@ const About = () => {
                 </div>
               </CardContent>
             </GradientCard>
-            <GradientCard
-              className="text-center border-0 shadow-elegant hover-lift"
-            >
+            <GradientCard className="text-center border-0 shadow-elegant hover-lift">
               <CardContent className="pt-6">
                 <div className="mx-auto mb-4 p-3 bg-gradient-to-r from-cyan-400 to-teal-400 rounded-full w-fit hover-scale">
                   <FavouriteSolidRounded className="h-5 w-5 md:h-6 md:w-6 text-white" />
@@ -256,7 +250,7 @@ const About = () => {
               Our Story
             </h2>
             <p className="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto">
-              Founded with a vision to make European education accessible to
+              Founded with a vision to make All  education accessible to
               talented students worldwide
             </p>
           </div>
@@ -269,7 +263,7 @@ const About = () => {
               <p>
                 Believion was established in 2019 by a team of passionate
                 education professionals who recognized the challenges students
-                face when navigating the complex landscape of European education
+                face when navigating the complex landscape of All  education
                 and visa applications.
               </p>
               <p>
@@ -424,13 +418,27 @@ const About = () => {
               className={`space-y-6 text-base md:text-lg text-gray-800 ${fadeInLeft}`}
             >
               <p>
-                To further simplify your journey, Believion has partnered with Fintiba, a secure platform that specializes in blocked accounts—a requirement for many international student visas, particularly in Germany. This partnership ensures our students have a smooth and reliable way to handle their required financial verification.
+                To further simplify your journey, Believion has partnered with
+                Fintiba, a secure platform that specializes in blocked
+                accounts—a requirement for many international student visas,
+                particularly in Germany. This partnership ensures our students
+                have a smooth and reliable way to handle their required
+                financial verification.
               </p>
               <p>
-                Fintiba offers a streamlined process for creating and managing blocked accounts, which is a mandatory requirement for student visas to Germany. Their digital platform makes it easy for students to set up their accounts, transfer funds, and generate the necessary documentation for visa applications.
+                Fintiba offers a streamlined process for creating and managing
+                blocked accounts, which is a mandatory requirement for student
+                visas to Germany. Their digital platform makes it easy for
+                students to set up their accounts, transfer funds, and generate
+                the necessary documentation for visa applications.
               </p>
               <p>
-                Through this partnership, Believion students receive priority support and guidance throughout the financial verification process. Fintiba's expertise in German financial regulations combined with Believion's educational consultancy creates a seamless experience for students pursuing their academic dreams in Germany.
+                Through this partnership, Believion students receive priority
+                support and guidance throughout the financial verification
+                process. Fintiba's expertise in German financial regulations
+                combined with Believion's educational consultancy creates a
+                seamless experience for students pursuing their academic dreams
+                in Germany.
               </p>
             </div>
 
@@ -450,9 +458,7 @@ const About = () => {
                 <ul className="space-y-3">
                   <li className="flex items-start space-x-3">
                     <div className="w-2 h-2 bg-cyan-400 rounded-full mt-2"></div>
-                    <span>
-                      Simplified blocked account setup process
-                    </span>
+                    <span>Simplified blocked account setup process</span>
                   </li>
                   <li className="flex items-start space-x-3">
                     <div className="w-2 h-2 bg-cyan-400 rounded-full mt-2"></div>
@@ -460,7 +466,9 @@ const About = () => {
                   </li>
                   <li className="flex items-start space-x-3">
                     <div className="w-2 h-2 bg-cyan-400 rounded-full mt-2"></div>
-                    <span>Expert guidance on German financial requirements</span>
+                    <span>
+                      Expert guidance on German financial requirements
+                    </span>
                   </li>
                   <li className="flex items-start space-x-3">
                     <div className="w-2 h-2 bg-cyan-400 rounded-full mt-2"></div>
@@ -468,7 +476,9 @@ const About = () => {
                   </li>
                   <li className="flex items-start space-x-3">
                     <div className="w-2 h-2 bg-cyan-400 rounded-full mt-2"></div>
-                    <span>Seamless integration with visa application process</span>
+                    <span>
+                      Seamless integration with visa application process
+                    </span>
                   </li>
                 </ul>
               </div>
@@ -477,7 +487,12 @@ const About = () => {
         </div>
       </section>
 
-      {/* Partnership Section */}
+      {/* Partnership Section - COMMENTED OUT */}
+      {/*
+        This section was previously used to display information about Believion's partnership
+        with Ravana Migration. It has been commented out as the partnership is no longer active
+        or the information needs to be updated. The section includes details about the collaboration,
+        benefits for students, and related imagery.
       <section className="py-16 md:py-20 bg-white">
         <div className="container mx-auto px-4">
           <div className={`text-center mb-12 md:mb-16 ${fadeInUp}`}>
@@ -533,7 +548,7 @@ const About = () => {
                   <li className="flex items-start space-x-3">
                     <div className="w-2 h-2 bg-cyan-400 rounded-full mt-2"></div>
                     <span>
-                      Combined expertise in European education systems
+                      Combined expertise in All  education systems
                     </span>
                   </li>
                   <li className="flex items-start space-x-3">
@@ -558,6 +573,7 @@ const About = () => {
           </div>
         </div>
       </section>
+      */}
     </div>
   );
 };
