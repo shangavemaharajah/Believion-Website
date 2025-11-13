@@ -211,7 +211,7 @@ const Contact = () => {
                 </li>
                 <li className="flex items-center space-x-3">
                   <div className="w-2 h-2 bg-teal-400 rounded-full"></div>
-                  <span>Over 1000 Successful Student & Migration Services</span>
+                  <span>Over 500 Successful Student & Migration Services</span>
                 </li>
                 <li className="flex items-center space-x-3">
                   <div className="w-2 h-2 bg-teal-400 rounded-full"></div>

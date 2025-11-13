@@ -36,7 +36,7 @@ const Hero = () => {
             <div className="space-y-3">
               {[
                 "99% visa success rate",
-                "Expert guidance for 4 top destinations",
+                " Expert guidance for top European destinations",
                 "End-to-end application support",
                 "5+ years of IT service excellence",
                 "10+ IT projects delivered",
