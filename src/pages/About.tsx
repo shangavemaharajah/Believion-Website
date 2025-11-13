@@ -26,13 +26,13 @@ const About = () => {
   const achievements = [
     {
       icon: UserGroupSolidRounded,
-      value: "1000+",
+      value: "500+",
       label: "Students Successfully Placed",
     },
     {
       icon: GlobeSolidRounded,
       value: "4",
-      label: "All  Countries Covered",
+      label: "European Countries Covered",
     },
     {
       icon: AiWebBrowsingSolidRounded,
@@ -55,7 +55,7 @@ const About = () => {
     {
       title: "Expertise & Excellence",
       description:
-        "Our team of seasoned professionals brings in-depth knowledge of All  education systems and visa requirements.",
+        "Our team of seasoned professionals brings in-depth knowledge of European education systems and visa requirements.",
     },
     {
       title: "Transparency & Integrity",
@@ -90,7 +90,7 @@ const About = () => {
               </span>
             </h1>
             <p className="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto mb-6">
-              Your trusted partner in realizing All  education dreams. We
+              Your trusted partner in realizing European education dreams. We
               specialize in visa consultation, IT services and consultancy and
               application support for students aspiring to study in Germany, UK,
               France, and Latvia.
@@ -250,7 +250,7 @@ const About = () => {
               Our Story
             </h2>
             <p className="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto">
-              Founded with a vision to make All  education accessible to
+              Founded with a vision to make European education accessible to
               talented students worldwide
             </p>
           </div>
@@ -276,7 +276,7 @@ const About = () => {
               </p>
               <p>
                 Today, Believion stands as a beacon of trust and excellence in
-                the education consultancy sector. We've helped over 1000
+                the education consultancy sector. We've helped over 500
                 students achieve their dreams of studying in Europe, maintaining
                 a remarkable 99% visa success rate across Germany, UK, France,
                 and Latvia.
@@ -548,7 +548,7 @@ const About = () => {
                   <li className="flex items-start space-x-3">
                     <div className="w-2 h-2 bg-cyan-400 rounded-full mt-2"></div>
                     <span>
-                      Combined expertise in All  education systems
+                      Combined expertise in European education systems
                     </span>
                   </li>
                   <li className="flex items-start space-x-3">
