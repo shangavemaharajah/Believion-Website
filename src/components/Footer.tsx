@@ -14,7 +14,7 @@ const Footer = () => {
               <span className="text-lg md:text-xl font-bold">Believion</span>
             </div>
              <p className="text-white text-sm md:text-base">
-               Transforming Dreams into Reality - Europe Education, Migration, Tech & BPO Solutions.
+               Transforming Dreams into Reality -  Global Education, Migration, Tech & BPO Solutions.
              </p>
             <div className="flex space-x-3 md:space-x-4">
               <a href="https://www.facebook.com/Believionlk?mibextid=ZbWKwL" target="_blank" rel="noopener noreferrer" className="w-8 h-8 md:w-10 md:h-10 bg-cyan-400/20 rounded-full flex items-center justify-center hover:bg-cyan-400/30 transition-colors hover-scale">
@@ -33,6 +33,7 @@ const Footer = () => {
               <li><a href="#" className="text-white hover:text-cyan-400 transition-colors hover-scale text-sm">United Kingdom </a></li>
               <li><a href="#" className="text-white hover:text-cyan-400 transition-colors hover-scale text-sm">France </a></li>
               <li><a href="#" className="text-white hover:text-cyan-400 transition-colors hover-scale text-sm">Latvia </a></li>
+              <li><a href="#" className="text-white hover:text-cyan-400 transition-colors hover-scale text-sm">Other European Countries </a></li>
             </ul>
           </div>
           
