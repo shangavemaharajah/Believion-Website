@@ -24,15 +24,12 @@ const Hero = () => {
                 Transforming Dreams into Reality -
                 <span className="bg-gradient-to-r from-cyan-400 to-teal-400 bg-clip-text text-transparent">
                   {" "}
-                  Europe Education, Migration, Tech & BPO Solutions.{" "}
+                  Global Education, Migration, Tech & BPO Solutions.{" "}
                 </span>
               </h1>
 
               <p className="text-lg md:text-xl text-gray-600 leading-relaxed">
-                Expert visa consultation for studying in Germany, UK, Latvia and
-                France. We've helped over 1,000 students achieve their European
-                education dreams. Additionally, we provide top-notch IT and BPO
-                services to global clients.
+                We specialize in student visa consultation, helping students to study in Germany, UK, France, Latvia, and 10+ other European countries with 100% or partial scholarships. With over 500 students successfully placed, our visa process is transparent, simple, and stress-free. Additionally, we provide innovative IT and BPO services to help businesses achieve efficiency, growth, and digital transformation.
               </p>
             </div>
 
