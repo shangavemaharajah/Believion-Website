@@ -15,7 +15,7 @@ const ContactPage = () => {
             <h1 className="text-4xl md:text-6xl font-bold text-blue-600 mb-6">
               Contact <span className="bg-gradient-to-r from-cyan-400 to-teal-400 bg-clip-text text-transparent">Us</span>
             </h1>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-xl text-blue-600 max-w-3xl mx-auto">
               Get in touch with our expert consultants for personalized guidance on your European education journey
             </p>
           </div>
