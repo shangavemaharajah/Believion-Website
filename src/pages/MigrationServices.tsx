@@ -266,9 +266,13 @@ return (
         <h1 className="text-4xl md:text-6xl font-bold text-blue-600 mb-6">
           Migration <span className="bg-gradient-to-r from-cyan-400 to-teal-400 bg-clip-text text-transparent">Services</span>
         </h1>
-        <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-6">
+        <p className="text-xl text-blue-600 max-w-3xl mx-auto mb-6">
           Professional migration services for students, professionals, and families seeking to relocate to Europe
-        </p>
+        </p><br/>
+        <p className="text-xl text-cyan-400 max-w-3xl mx-auto mb-6">
+          We offer expert student visa consultation for Germany, the UK, France, Latvia, and 10+ European countries. We help students get 100% or partial scholarships and guide them through a clear and stress-free visa process.
+          With over 500+ successful placements, we provide reliable support from application to arrival.
+        </p><br/>
         <div className="flex justify-center space-x-4">
           <a href="https://www.facebook.com/Believionlk?mibextid=ZbWKwL" target="_blank" rel="noopener noreferrer" className="w-10 h-10 md:w-12 md:h-12 bg-cyan-400/20 rounded-full flex items-center justify-center hover:bg-cyan-400/30 transition-colors hover-scale">
             <Facebook className="h-5 w-5 md:h-6 md:w-6 text-cyan-400" />

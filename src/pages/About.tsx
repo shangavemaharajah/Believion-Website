@@ -89,11 +89,13 @@ const About = () => {
                 Believion
               </span>
             </h1>
-            <p className="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto mb-6">
-              Your trusted partner in realizing European education dreams. We
-              specialize in visa consultation, IT services and consultancy and
-              application support for students aspiring to study in Germany, UK,
-              France, and Latvia.
+            <p className="text-lg md:text-xl text-blue-600 max-w-3xl mx-auto mb-6">
+              Your trusted partner in delivering professional migration assistance, IT services, and BPO solutions designed to support seamless global operations.
+            </p><br/>
+            <p className="text-lg md:text-xl text-cyan-400 max-w-3xl mx-auto mb-6">
+              We are your trusted partner in providing professional migration support, IT services, and comprehensive BPO solutions.
+Our team delivers reliable, scalable, and tailored services to strengthen your business operations.
+Empower your organization with efficient, future-ready solutions for global growth and success.
             </p>
           </div>
 
