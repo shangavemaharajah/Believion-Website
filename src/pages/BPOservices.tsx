@@ -18,7 +18,7 @@ const BPOServices = () => {
             <p className="text-xl text-blue-600 max-w-3xl mx-auto">
               Comprehensive Business Process Outsourcing solutions tailored to your needs.
             </p><br/>
-            <p className="text-xl text-blue-600 max-w-3xl mx-auto">
+            <p className="text-xl text-cyan-400 max-w-3xl mx-auto">
               We offer complete BPO services, including customer support, back-office operations, and specialized KPO services.
               Our team delivers reliable, scalable solutions tailored to your business needs.
               Boost your business performance with our efficient and cost-effective BPO services.

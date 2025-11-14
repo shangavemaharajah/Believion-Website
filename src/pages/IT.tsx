@@ -69,7 +69,7 @@ return (
         <p className="text-xl text-blue-600 max-w-3xl mx-auto mb-6">
           Comprehensive IT solutions to empower your business with technology.
         </p>
-        <p className="text-xl text-blue-600 max-w-3xl mx-auto mb-6">
+        <p className="text-xl text-cyan-400 max-w-3xl mx-auto mb-6">
           We provide complete IT solutions including software development, cloud services, infrastructure, and cybersecurity.
           Our expert team delivers reliable, scalable, and tailored solutions to match your business needs.
           Boost your business performance with secure, innovative, and future-ready IT services.
