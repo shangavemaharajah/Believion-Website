@@ -143,7 +143,7 @@ const Contact = () => {
           <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-blue-600 mb-4">
             Start Your Journey Today
           </h2>
-          <p className="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto">
+          <p className="text-lg md:text-xl text-blue-600 max-w-3xl mx-auto">
             Get in touch for a free consultation and take the first step towards your European education
           </p>
         </div>
