@@ -67,7 +67,7 @@ return (
           IT <span className="bg-gradient-to-r from-cyan-400 to-teal-400 bg-clip-text text-transparent">Services</span>
         </h1>
         <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-6">
-          Comprehensive IT solutions to empower your business with technology
+          Comprehensive IT solutions to empower your business with technology.
         </p>
         <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-6">
           We provide complete IT solutions including software development, cloud services, infrastructure, and cybersecurity.

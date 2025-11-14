@@ -16,7 +16,7 @@ const BPOServices = () => {
               BPO <span className="bg-gradient-to-r from-cyan-400 to-teal-400 bg-clip-text text-transparent">Services</span>
             </h1>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Comprehensive Business Process Outsourcing solutions tailored to your needs
+              Comprehensive Business Process Outsourcing solutions tailored to your needs.
             </p>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
               We offer complete BPO services, including customer support, back-office operations, and specialized KPO services.
