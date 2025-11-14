@@ -69,6 +69,11 @@ return (
         <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-6">
           Comprehensive IT solutions to empower your business with technology
         </p>
+        <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-6">
+          We provide complete IT solutions including software development, cloud services, infrastructure, and cybersecurity.
+          Our expert team delivers reliable, scalable, and tailored solutions to match your business needs.
+          Boost your business performance with secure, innovative, and future-ready IT services.
+        </p>
         <div className="flex justify-center space-x-4">
           <a href="https://www.facebook.com/Believionlk?mibextid=ZbWKwL" target="_blank" rel="noopener noreferrer" className="w-10 h-10 md:w-12 md:h-12 bg-cyan-400/20 rounded-full flex items-center justify-center hover:bg-cyan-400/30 transition-colors hover-scale">
             <Facebook className="h-5 w-5 md:h-6 md:w-6 text-cyan-400" />
