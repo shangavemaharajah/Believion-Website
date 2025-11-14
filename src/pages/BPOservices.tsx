@@ -23,7 +23,7 @@ const BPOServices = () => {
               We offer complete BPO services, including customer support, back-office operations, and specialized KPO services.
               Our team delivers reliable, scalable solutions tailored to your business needs.
               Boost your business performance with our efficient and cost-effective BPO services.
-            </p>
+            </p><br/>
             <div className="flex justify-center space-x-4">
               <a href="https://www.facebook.com/Believionlk?mibextid=ZbWKwL" target="_blank" rel="noopener noreferrer" className="w-10 h-10 md:w-12 md:h-12 bg-cyan-400/20 rounded-full flex items-center justify-center hover:bg-cyan-400/30 transition-colors hover-scale">
                 <Facebook className="h-5 w-5 md:h-6 md:w-6 text-cyan-400" />
