@@ -78,7 +78,7 @@ export const HeroSection = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.3 }}
-            className="font-display text-4xl md:text-5xl lg:text-7xl font-bold text-blue-600 max-w-4xl leading-tight"
+            className="font-display text-4xl md:text-5xl lg:text-7xl font-bold text-[hsl(var(--blue-eu))] max-w-4xl leading-tight"
           >
             Transforming Dreams
             <br />
@@ -140,7 +140,7 @@ export const HeroSection = () => {
           >
             {stats.map((stat, index) => (
               <div key={index} className="text-center">
-                <div className="text-3xl md:text-4xl font-display font-bold text-blue-600">
+                <div className="text-3xl md:text-4xl font-display font-bold text-[hsl(var(--blue-eu))]">
                   {stat.value}
                 </div>
                 <div className="text-sm text-muted-foreground mt-1">

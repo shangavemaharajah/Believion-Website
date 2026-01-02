@@ -30,7 +30,7 @@ const Header = () => {
               alt="Believion Logo"
               className="h-12 w-12 md:h-16 md:w-16"
             />
-            <span className="text-lg md:text-xl font-bold text-blue-600">
+            <span className="text-lg md:text-xl font-bold text-[hsl(var(--blue-eu))]">
               Believion
             </span>
           </div>
@@ -38,31 +38,31 @@ const Header = () => {
           <nav className="hidden md:flex items-center space-x-6 lg:space-x-8">
             <a
               href="/migration-services"
-              className="text-gray-800 hover:text-blue-600 transition-colors hover-scale text-sm md:text-base"
+              className="text-gray-800 hover:text-[hsl(var(--blue-eu))] transition-colors hover-scale text-sm md:text-base"
             >
               Migration Services
             </a>
             <a
               href="/it-services"
-              className="text-gray-800 hover:text-blue-600 transition-colors hover-scale text-sm md:text-base"
+              className="text-gray-800 hover:text-[hsl(var(--blue-eu))] transition-colors hover-scale text-sm md:text-base"
             >
               IT Services
             </a>
             <a
               href="/bpo-services"
-              className="text-gray-800 hover:text-blue-600 transition-colors hover-scale text-sm md:text-base"
+              className="text-gray-800 hover:text-[hsl(var(--blue-eu))] transition-colors hover-scale text-sm md:text-base"
             >
               BPO Services
             </a>
             <a
               href="/about"
-              className="text-gray-800 hover:text-blue-600 transition-colors hover-scale text-sm md:text-base"
+              className="text-gray-800 hover:text-[hsl(var(--blue-eu))] transition-colors hover-scale text-sm md:text-base"
             >
               About
             </a>
             <a
               href="/contact"
-              className="text-gray-800 hover:text-blue-600 transition-colors hover-scale text-sm md:text-base"
+              className="text-gray-800 hover:text-[hsl(var(--blue-eu))] transition-colors hover-scale text-sm md:text-base"
             >
               Contact
             </a>
@@ -70,7 +70,7 @@ const Header = () => {
 
           <div className="flex items-center space-x-2 md:space-x-4">
             <div className="hidden md:flex items-center space-x-2 text-sm text-gray-600 hover-scale">
-              <Phone className="h-4 w-4 text-blue-600" />
+              <Phone className="h-4 w-4 text-[hsl(var(--blue-eu))]" />
               <span className="text-gray-800 text-sm md:text-base">
                 +94 74 080 4612
               </span>
@@ -104,36 +104,36 @@ const Header = () => {
             <div className="flex flex-col space-y-4">
               <a
                 href="/migration-services"
-                className="text-gray-800 hover:text-blue-600 transition-colors hover-scale py-2 text-base"
+                className="text-gray-800 hover:text-[hsl(var(--blue-eu))] transition-colors hover-scale py-2 text-base"
               >
                 Migration Services
               </a>
               <a
                 href="/it-services"
-                className="text-gray-800 hover:text-blue-600 transition-colors hover-scale py-2 text-base"
+                className="text-gray-800 hover:text-[hsl(var(--blue-eu))] transition-colors hover-scale py-2 text-base"
               >
                 IT Services
               </a>
               <a
                 href="/bpo-services"
-                className="text-gray-800 hover:text-blue-600 transition-colors hover-scale py-2 text-base"
+                className="text-gray-800 hover:text-[hsl(var(--blue-eu))] transition-colors hover-scale py-2 text-base"
               >
                 BPO Services
               </a>
               <a
                 href="/about"
-                className="text-gray-800 hover:text-blue-600 transition-colors hover-scale py-2 text-base"
+                className="text-gray-800 hover:text-[hsl(var(--blue-eu))] transition-colors hover-scale py-2 text-base"
               >
                 About
               </a>
               <a
                 href="/contact"
-                className="text-gray-800 hover:text-blue-600 transition-colors hover-scale py-2 text-base"
+                className="text-gray-800 hover:text-[hsl(var(--blue-eu))] transition-colors hover-scale py-2 text-base"
               >
                 Contact
               </a>
               <div className="flex items-center space-x-2 pt-2">
-                <Phone className="h-4 w-4 text-blue-600" />
+                <Phone className="h-4 w-4 text-[hsl(var(--blue-eu))]" />
                 <span className="text-gray-800">+94 74 080 4612</span>
               </div>
               <Button

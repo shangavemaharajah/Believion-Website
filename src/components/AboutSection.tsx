@@ -39,10 +39,10 @@ export const AboutSection = () => {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
           >
-            <span className="text-primary font-semibold text-sm uppercase tracking-wider">About Us</span>
+            <span className="text-[hsl(var(--blue-eu))] font-semibold text-sm uppercase tracking-wider">About Us</span>
             <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mt-4">
               Why Choose{" "}
-              <span className="text-gradient">Believion?</span>
+              <span className="bg-gradient-to-r from-cyan-400 to-teal-400 bg-clip-text text-transparent">Believion?</span>
             </h2>
             <p className="text-muted-foreground text-lg mt-6 leading-relaxed">
               We specialize in student visa consultation, helping students to study in Germany, UK, France, 
@@ -57,15 +57,15 @@ export const AboutSection = () => {
             {/* Mini stats */}
             <div className="flex flex-wrap gap-8 mt-10">
               <div>
-                <div className="text-4xl font-display font-bold text-primary">99%</div>
+                <div className="text-4xl font-display font-bold text-[hsl(var(--blue-eu))]">99%</div>
                 <div className="text-sm text-muted-foreground">Visa Success Rate</div>
               </div>
               <div>
-                <div className="text-4xl font-display font-bold text-primary">5+</div>
+                <div className="text-4xl font-display font-bold text-[hsl(var(--blue-eu))]">5+</div>
                 <div className="text-sm text-muted-foreground">Years Experience</div>
               </div>
               <div>
-                <div className="text-4xl font-display font-bold text-primary">500+</div>
+                <div className="text-4xl font-display font-bold text-[hsl(var(--blue-eu))]">500+</div>
                 <div className="text-sm text-muted-foreground">Happy Clients</div>
               </div>
             </div>

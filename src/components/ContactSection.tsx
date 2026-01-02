@@ -71,7 +71,7 @@ export const ContactSection = () => {
           viewport={{ once: true }}
           className="text-center max-w-3xl mx-auto mb-16"
         >
-          <span className="text-blue-600 font-semibold text-sm uppercase tracking-wider">Contact Us</span>
+          <span className="text-[hsl(var(--blue-eu))] font-semibold text-sm uppercase tracking-wider">Contact Us</span>
           <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mt-4">
             Start Your Journey{" "}
             <span className="bg-gradient-to-r from-cyan-400 to-teal-400 bg-clip-text text-transparent">Today</span>

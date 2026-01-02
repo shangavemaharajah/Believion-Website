@@ -61,10 +61,10 @@ export const ServicesSection = () => {
           viewport={{ once: true }}
           className="text-center max-w-3xl mx-auto mb-16 lg:mb-24"
         >
-          <span className="text-primary font-semibold text-sm uppercase tracking-wider">Our Services</span>
-          <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mt-4">
+          <span className="text-[hsl(var(--blue-eu))] font-semibold text-sm uppercase tracking-wider">Our Services</span>
+          <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mt-4 text-blue-600">
             Comprehensive Solutions for Your{" "}
-            <span className="text-gradient">Future</span>
+            <span className="bg-gradient-to-r from-cyan-400 to-teal-400 bg-clip-text text-transparent">Future</span>
           </h2>
           <p className="text-muted-foreground text-lg mt-6">
             From education and migration to IT and business solutions, we're your trusted partner for growth
