@@ -60,6 +60,7 @@ export const ContactSection = () => {
     });
   };
 
+
   return (
     <section id="contact" className="py-24 lg:py-32 bg-background">
       <div className="container mx-auto px-4 lg:px-8">
@@ -70,10 +71,10 @@ export const ContactSection = () => {
           viewport={{ once: true }}
           className="text-center max-w-3xl mx-auto mb-16"
         >
-          <span className="text-primary font-semibold text-sm uppercase tracking-wider">Contact Us</span>
+          <span className="text-blue-600 font-semibold text-sm uppercase tracking-wider">Contact Us</span>
           <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mt-4">
             Start Your Journey{" "}
-            <span className="text-gradient">Today</span>
+            <span className="bg-gradient-to-r from-cyan-400 to-teal-400 bg-clip-text text-transparent">Today</span>
           </h2>
           <p className="text-muted-foreground text-lg mt-6">
             Get in touch for a free consultation and take the first step towards your European education
@@ -118,12 +119,24 @@ export const ContactSection = () => {
               ))}
             </div>
 
-            {/* Map placeholder */}
-            <div className="mt-10 rounded-2xl overflow-hidden bg-muted h-48 flex items-center justify-center">
-              <div className="text-center text-muted-foreground">
-                <MapPin className="w-8 h-8 mx-auto mb-2" />
-                <p className="text-sm">331 Main Road Pandiruppu, Kalmunai</p>
-              </div>
+            {/* Google Map */}
+            <div className="mt-10 rounded-2xl overflow-hidden bg-muted h-64 md:h-72">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3953.123456789!2d81.8241!3d7.4213!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zN8KwMjUnMTYuNyJOIDgxwrQ0JzU2LjgiRQ!5e0!3m2!1sen!2slk!4v1234567890123!5m2!1sen!2slk&markers=color:red%7C7.4213,81.8241"
+                width="100%"
+                height="100%"
+                style={{ border: 0, borderRadius: '1rem' }}
+                allowFullScreen
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                title="Believion Education Office Location"
+              ></iframe>
+            </div>
+            
+            {/* Map directions note */}
+            <div className="mt-4 text-sm text-muted-foreground flex items-center gap-2">
+              <MapPin className="w-4 h-4" />
+              <p>Click on the map marker for directions to our office</p>
             </div>
           </motion.div>
 
@@ -226,7 +239,7 @@ export const ContactSection = () => {
                   />
                 </div>
 
-                <Button type="submit" variant="default" size="lg" className="w-full group">
+                <Button type="submit" size="lg" className="w-full group">
                   Book Free Consultation
                   <Send className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </Button>

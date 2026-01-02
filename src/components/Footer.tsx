@@ -1,4 +1,4 @@
-import { Phone, Mail, MapPin, Facebook, Twitter, Linkedin, Instagram } from "lucide-react";
+import { Phone, Mail, MapPin, Facebook, Linkedin } from "lucide-react";
 import logo from "@/assets/a01da78b-e2a6-4368-8a64-bfa852bbf915.jpg";
 
 const footerLinks = {
@@ -24,9 +24,7 @@ const footerLinks = {
 
 const socialLinks = [
   { icon: Facebook, href: "https://www.facebook.com/Believionlk?mibextid=ZbWKwL" },
-  { icon: Twitter, href: "#" },
   { icon: Linkedin, href: "https://www.linkedin.com/company/believion/" },
-  { icon: Instagram, href: "#" },
 ];
 
 const Footer = () => {
