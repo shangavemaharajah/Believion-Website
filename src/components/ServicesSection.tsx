@@ -1,9 +1,9 @@
 import { motion } from "framer-motion";
 import { GraduationCap, Code, Headphones, ArrowRight, FileText, Users, Globe, Briefcase } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import europeCities from "@/assets/big-ben-london-clock-tower-uk-thames-river-85419623.webp";
-import itServices from "@/assets/istockphoto-526258817-612x612.jpg";
-import bpoServices from "@/assets/istockphoto-486585530-612x612.jpg";
+import europeCities from "@/assets/europe-cities.jpg";
+import itServices from "@/assets/it-services.jpg";
+import bpoServices from "@/assets/bpo-services.jpg";
 
 const services = [
   {
